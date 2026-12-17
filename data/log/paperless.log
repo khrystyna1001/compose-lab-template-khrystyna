@@ -1,0 +1,402 @@
+[2026-12-17 07:43:02,143] [INFO] [paperless.management.consumer] Processing existing files in /usr/src/paperless/consume
+[2026-12-17 07:43:02,154] [INFO] [paperless.management.consumer] Watching /usr/src/paperless/consume using native file system events
+[2026-12-17 07:43:05,051] [INFO] [paperless.asgi] [init] Paperless-ngx version: v3.6.1
+[2026-12-17 07:43:05,055] [INFO] [_granian.serve] Started worker-1
+[2026-12-17 07:43:19,026] [INFO] [_granian.serve] Stopping worker-1
+[2026-12-17 07:44:17,293] [INFO] [paperless.management.consumer] Processing existing files in /usr/src/paperless/consume
+[2026-12-17 07:44:17,296] [INFO] [paperless.management.consumer] Watching /usr/src/paperless/consume using native file system events
+[2026-12-17 07:44:21,324] [INFO] [paperless.asgi] [init] Paperless-ngx version: v3.6.1
+[2026-12-17 07:44:21,346] [INFO] [_granian.serve] Started worker-1
+[2026-12-17 07:44:35,867] [DEBUG] [paperless.auth] Creating initial superuser ``
+[2026-12-17 07:50:19,808] [DEBUG] [paperless.tasks] [c2502ec4] Executing plugin ConsumerPreflightPlugin
+[2026-12-17 07:50:19,884] [INFO] [paperless.tasks] [c2502ec4] ConsumerPreflightPlugin completed with no message
+[2026-12-17 07:50:19,885] [DEBUG] [paperless.tasks] [c2502ec4] Executing plugin AsnCheckPlugin
+[2026-12-17 07:50:19,886] [INFO] [paperless.tasks] [c2502ec4] AsnCheckPlugin completed with no message
+[2026-12-17 07:50:19,886] [DEBUG] [paperless.tasks] [c2502ec4] Skipping plugin CollatePlugin
+[2026-12-17 07:50:19,893] [DEBUG] [paperless.tasks] [c2502ec4] Skipping plugin BarcodePlugin
+[2026-12-17 07:50:19,894] [DEBUG] [paperless.tasks] [c2502ec4] Executing plugin AsnCheckPlugin
+[2026-12-17 07:50:19,894] [INFO] [paperless.tasks] [c2502ec4] AsnCheckPlugin completed with no message
+[2026-12-17 07:50:19,895] [DEBUG] [paperless.tasks] [c2502ec4] Executing plugin WorkflowTriggerPlugin
+[2026-12-17 07:50:19,916] [INFO] [paperless.tasks] [c2502ec4] WorkflowTriggerPlugin completed with: 
+[2026-12-17 07:50:19,917] [DEBUG] [paperless.tasks] [c2502ec4] Executing plugin ConsumeTaskPlugin
+[2026-12-17 07:50:19,918] [INFO] [paperless.consumer] [c2502ec4] Consuming notice-greywater.jpg
+[2026-12-17 07:50:19,923] [DEBUG] [paperless.consumer] [c2502ec4] Detected mime type: image/jpeg
+[2026-12-17 07:50:19,957] [DEBUG] [paperless.consumer] [c2502ec4] Parser: Paperless-ngx Tesseract OCR Parser v3.6.1
+[2026-12-17 07:50:19,963] [DEBUG] [paperless.consumer] [c2502ec4] Parsing notice-greywater.jpg...
+[2026-12-17 07:50:19,966] [DEBUG] [paperless.consumer] [c2502ec4] Archive: yes - image document, ARCHIVE_FILE_GENERATION=auto
+[2026-12-17 07:50:20,840] [DEBUG] [paperless.parsing.tesseract] [c2502ec4] Text detection: original_has_text=False (text_length=0, mode=auto, produce_archive=True)
+[2026-12-17 07:50:20,840] [DEBUG] [paperless.parsing.tesseract] [c2502ec4] OCR strategy: full OCR — OCR_MODE=auto
+[2026-12-17 07:50:20,856] [WARNING] [paperless.parsing.tesseract] [c2502ec4] Error while getting DPI from image /tmp/paperless/paperless-ngxrdyp1a5d/notice-greywater.jpg: 'dpi'
+[2026-12-17 07:50:20,857] [DEBUG] [paperless.parsing.tesseract] [c2502ec4] Estimated DPI 120 based on image width 1000
+[2026-12-17 07:50:20,858] [DEBUG] [paperless.parsing.tesseract] [c2502ec4] Calling OCRmyPDF with args: {'input_file_or_options': PosixPath('/tmp/paperless/paperless-ngxrdyp1a5d/notice-greywater.jpg'), 'output_file': PosixPath('/tmp/paperless/paperless-jz87_z_j/archive.pdf'), 'use_threads': True, 'jobs': 8, 'language': 'eng', 'output_type': OutputTypeChoices.PDF_A, 'progress_bar': False, 'color_conversion_strategy': ColorConvertChoices.RGB, 'clean': True, 'deskew': True, 'rotate_pages': True, 'rotate_pages_threshold': 12.0, 'sidecar': PosixPath('/tmp/paperless/paperless-jz87_z_j/sidecar.txt'), 'image_dpi': 120}
+[2026-12-17 07:50:21,374] [WARNING] [ocrmypdf.builtin_plugins.ghostscript] [c2502ec4] Ghostscript 10.5.1 drops ToUnicode mappings that expand to more than one character while writing PDF/A, so ligatures and conjuncts in complex-script text may not copy or search correctly. Please upgrade to Ghostscript 10.7.0 or later, which fixes this.
+[2026-12-17 07:50:21,394] [INFO] [ocrmypdf._pipeline] [c2502ec4] Input file is not a PDF, checking if it is an image...
+[2026-12-17 07:50:21,424] [INFO] [ocrmypdf._pipeline] [c2502ec4] Input file is an image
+[2026-12-17 07:50:21,425] [INFO] [ocrmypdf._pipeline] [c2502ec4] Image seems valid. Try converting to PDF...
+[2026-12-17 07:50:21,451] [INFO] [ocrmypdf._pipeline] [c2502ec4] Successfully converted to PDF, processing...
+[2026-12-17 07:50:22,324] [INFO] [ocrmypdf._pipeline] page is facing ⇧, confidence 15.58 - rotation appears correct
+[2026-12-17 07:50:23,872] [INFO] [ocrmypdf._graft] [c2502ec4] Parsing 1 pages with HocrParser
+[2026-12-17 07:50:25,544] [INFO] [ocrmypdf._pipelines.ocr] [c2502ec4] Postprocessing...
+[2026-12-17 07:50:25,790] [INFO] [ocrmypdf._pipeline] [c2502ec4] Image optimization ratio: 1.09 savings: 8.2%
+[2026-12-17 07:50:25,790] [INFO] [ocrmypdf._pipeline] [c2502ec4] Total file size ratio: 1.19 savings: 16.2%
+[2026-12-17 07:50:25,792] [INFO] [ocrmypdf._pipelines._common] [c2502ec4] Output file is a PDF/A-2b (as expected)
+[2026-12-17 07:50:25,802] [DEBUG] [paperless.parsing.tesseract] [c2502ec4] Using text from sidecar file
+[2026-12-17 07:50:25,803] [DEBUG] [paperless.consumer] [c2502ec4] Generating thumbnail for notice-greywater.jpg...
+[2026-12-17 07:50:25,946] [DEBUG] [paperless.parsing] [c2502ec4] Execute: pdftoppm -f 1 -l 1 -r 120.0 -png -singlefile -cropbox /tmp/paperless/paperless-jz87_z_j/archive.pdf /tmp/paperless/paperless-jz87_z_j/page1
+[2026-12-17 07:50:26,872] [INFO] [paperless.parsing] [c2502ec4] pdftoppm exited 0
+[2026-12-17 07:50:27,343] [DEBUG] [paperless.classifier] [c2502ec4] Document classification model does not exist (yet), not performing automatic matching.
+[2026-12-17 07:50:27,350] [DEBUG] [paperless.consumer] [c2502ec4] Saving record to database
+[2026-12-17 07:50:27,351] [DEBUG] [paperless.consumer] [c2502ec4] Creation date from st_mtime: 2026-12-17 07:50:19+00:00
+[2026-12-17 07:50:27,492] [DEBUG] [paperless.consumer] [c2502ec4] Deleting original file /tmp/paperless/tmpi15t1mt1/notice-greywater.jpg
+[2026-12-17 07:50:27,492] [DEBUG] [paperless.consumer] [c2502ec4] Deleting working copy /tmp/paperless/paperless-ngxrdyp1a5d/notice-greywater.jpg
+[2026-12-17 07:50:27,495] [DEBUG] [paperless.parsing.tesseract] [c2502ec4] Cleaning up temporary directory /tmp/paperless/paperless-jz87_z_j
+[2026-12-17 07:50:27,502] [INFO] [paperless.consumer] [c2502ec4] Document 2026-12-17 notice-greywater consumption finished
+[2026-12-17 07:50:27,507] [INFO] [paperless.tasks] [c2502ec4] ConsumeTaskPlugin completed with: {'document_id': 1}
+[2026-12-17 07:50:29,090] [DEBUG] [paperless.tasks] [2d2130f7] Executing plugin ConsumerPreflightPlugin
+[2026-12-17 07:50:29,107] [INFO] [paperless.tasks] [2d2130f7] ConsumerPreflightPlugin completed with no message
+[2026-12-17 07:50:29,108] [DEBUG] [paperless.tasks] [2d2130f7] Executing plugin AsnCheckPlugin
+[2026-12-17 07:50:29,108] [INFO] [paperless.tasks] [2d2130f7] AsnCheckPlugin completed with no message
+[2026-12-17 07:50:29,108] [DEBUG] [paperless.tasks] [2d2130f7] Skipping plugin CollatePlugin
+[2026-12-17 07:50:29,112] [DEBUG] [paperless.tasks] [2d2130f7] Skipping plugin BarcodePlugin
+[2026-12-17 07:50:29,113] [DEBUG] [paperless.tasks] [2d2130f7] Executing plugin AsnCheckPlugin
+[2026-12-17 07:50:29,113] [INFO] [paperless.tasks] [2d2130f7] AsnCheckPlugin completed with no message
+[2026-12-17 07:50:29,113] [DEBUG] [paperless.tasks] [2d2130f7] Executing plugin WorkflowTriggerPlugin
+[2026-12-17 07:50:29,120] [INFO] [paperless.tasks] [2d2130f7] WorkflowTriggerPlugin completed with: 
+[2026-12-17 07:50:29,120] [DEBUG] [paperless.tasks] [2d2130f7] Executing plugin ConsumeTaskPlugin
+[2026-12-17 07:50:29,121] [INFO] [paperless.consumer] [2d2130f7] Consuming receipt-saltmarsh.png
+[2026-12-17 07:50:29,173] [DEBUG] [paperless.consumer] [2d2130f7] Detected mime type: image/png
+[2026-12-17 07:50:29,200] [DEBUG] [paperless.consumer] [2d2130f7] Parser: Paperless-ngx Tesseract OCR Parser v3.6.1
+[2026-12-17 07:50:29,204] [DEBUG] [paperless.consumer] [2d2130f7] Parsing receipt-saltmarsh.png...
+[2026-12-17 07:50:29,206] [DEBUG] [paperless.consumer] [2d2130f7] Archive: yes - image document, ARCHIVE_FILE_GENERATION=auto
+[2026-12-17 07:50:29,874] [DEBUG] [paperless.parsing.tesseract] [2d2130f7] Text detection: original_has_text=False (text_length=0, mode=auto, produce_archive=True)
+[2026-12-17 07:50:29,874] [DEBUG] [paperless.parsing.tesseract] [2d2130f7] OCR strategy: full OCR — OCR_MODE=auto
+[2026-12-17 07:50:29,887] [WARNING] [paperless.parsing.tesseract] [2d2130f7] Error while getting DPI from image /tmp/paperless/paperless-ngxtghhi0wi/receipt-saltmarsh.png: 'dpi'
+[2026-12-17 07:50:29,888] [DEBUG] [paperless.parsing.tesseract] [2d2130f7] Estimated DPI 120 based on image width 1000
+[2026-12-17 07:50:29,889] [DEBUG] [paperless.parsing.tesseract] [2d2130f7] Calling OCRmyPDF with args: {'input_file_or_options': PosixPath('/tmp/paperless/paperless-ngxtghhi0wi/receipt-saltmarsh.png'), 'output_file': PosixPath('/tmp/paperless/paperless-qefmdmwr/archive.pdf'), 'use_threads': True, 'jobs': 8, 'language': 'eng', 'output_type': OutputTypeChoices.PDF_A, 'progress_bar': False, 'color_conversion_strategy': ColorConvertChoices.RGB, 'clean': True, 'deskew': True, 'rotate_pages': True, 'rotate_pages_threshold': 12.0, 'sidecar': PosixPath('/tmp/paperless/paperless-qefmdmwr/sidecar.txt'), 'image_dpi': 120}
+[2026-12-17 07:50:30,126] [WARNING] [ocrmypdf.builtin_plugins.ghostscript] [2d2130f7] Ghostscript 10.5.1 drops ToUnicode mappings that expand to more than one character while writing PDF/A, so ligatures and conjuncts in complex-script text may not copy or search correctly. Please upgrade to Ghostscript 10.7.0 or later, which fixes this.
+[2026-12-17 07:50:30,143] [INFO] [ocrmypdf._pipeline] [2d2130f7] Input file is not a PDF, checking if it is an image...
+[2026-12-17 07:50:30,159] [INFO] [ocrmypdf._pipeline] [2d2130f7] Input file is an image
+[2026-12-17 07:50:30,159] [INFO] [ocrmypdf._pipeline] [2d2130f7] Image seems valid. Try converting to PDF...
+[2026-12-17 07:50:30,169] [INFO] [ocrmypdf._pipeline] [2d2130f7] Successfully converted to PDF, processing...
+[2026-12-17 07:50:30,844] [INFO] [ocrmypdf._pipeline] page is facing ⇧, confidence 11.01 - no change
+[2026-12-17 07:50:32,086] [INFO] [ocrmypdf._graft] [2d2130f7] Parsing 1 pages with HocrParser
+[2026-12-17 07:50:33,148] [INFO] [ocrmypdf._pipelines.ocr] [2d2130f7] Postprocessing...
+[2026-12-17 07:50:33,316] [INFO] [ocrmypdf._pipeline] [2d2130f7] Image optimization ratio: 1.19 savings: 16.1%
+[2026-12-17 07:50:33,316] [INFO] [ocrmypdf._pipeline] [2d2130f7] Total file size ratio: 1.46 savings: 31.6%
+[2026-12-17 07:50:33,318] [INFO] [ocrmypdf._pipelines._common] [2d2130f7] Output file is a PDF/A-2b (as expected)
+[2026-12-17 07:50:33,324] [DEBUG] [paperless.parsing.tesseract] [2d2130f7] Using text from sidecar file
+[2026-12-17 07:50:33,325] [DEBUG] [paperless.consumer] [2d2130f7] Generating thumbnail for receipt-saltmarsh.png...
+[2026-12-17 07:50:33,368] [DEBUG] [paperless.parsing] [2d2130f7] Execute: pdftoppm -f 1 -l 1 -r 120.0 -png -singlefile -cropbox /tmp/paperless/paperless-qefmdmwr/archive.pdf /tmp/paperless/paperless-qefmdmwr/page1
+[2026-12-17 07:50:33,860] [INFO] [paperless.parsing] [2d2130f7] pdftoppm exited 0
+[2026-12-17 07:50:34,228] [WARNING] [paperless.regex] [2d2130f7] Regular expression finditer timed out for pattern (\b|(?!=([_-])))(\d{1,2})[\.\/-](\d{1,2})[\.\/-](\d{4}|\d{2})(\b|(?=([_-…
+[2026-12-17 07:50:34,237] [DEBUG] [paperless.classifier] [2d2130f7] Document classification model does not exist (yet), not performing automatic matching.
+[2026-12-17 07:50:34,243] [DEBUG] [paperless.consumer] [2d2130f7] Saving record to database
+[2026-12-17 07:50:34,243] [DEBUG] [paperless.consumer] [2d2130f7] Creation date from st_mtime: 2026-12-17 07:50:19+00:00
+[2026-12-17 07:50:34,381] [DEBUG] [paperless.consumer] [2d2130f7] Deleting original file /tmp/paperless/tmpr6srbai8/receipt-saltmarsh.png
+[2026-12-17 07:50:34,381] [DEBUG] [paperless.consumer] [2d2130f7] Deleting working copy /tmp/paperless/paperless-ngxtghhi0wi/receipt-saltmarsh.png
+[2026-12-17 07:50:34,383] [DEBUG] [paperless.parsing.tesseract] [2d2130f7] Cleaning up temporary directory /tmp/paperless/paperless-qefmdmwr
+[2026-12-17 07:50:34,388] [INFO] [paperless.consumer] [2d2130f7] Document 2026-12-17 receipt-saltmarsh consumption finished
+[2026-12-17 07:50:34,392] [INFO] [paperless.tasks] [2d2130f7] ConsumeTaskPlugin completed with: {'document_id': 2}
+[2026-12-17 07:50:39,286] [DEBUG] [paperless.tasks] [834c1f76] Executing plugin ConsumerPreflightPlugin
+[2026-12-17 07:50:39,306] [INFO] [paperless.tasks] [834c1f76] ConsumerPreflightPlugin completed with no message
+[2026-12-17 07:50:39,306] [DEBUG] [paperless.tasks] [834c1f76] Executing plugin AsnCheckPlugin
+[2026-12-17 07:50:39,307] [INFO] [paperless.tasks] [834c1f76] AsnCheckPlugin completed with no message
+[2026-12-17 07:50:39,309] [DEBUG] [paperless.tasks] [834c1f76] Skipping plugin CollatePlugin
+[2026-12-17 07:50:39,313] [DEBUG] [paperless.tasks] [834c1f76] Skipping plugin BarcodePlugin
+[2026-12-17 07:50:39,314] [DEBUG] [paperless.tasks] [834c1f76] Executing plugin AsnCheckPlugin
+[2026-12-17 07:50:39,314] [INFO] [paperless.tasks] [834c1f76] AsnCheckPlugin completed with no message
+[2026-12-17 07:50:39,314] [DEBUG] [paperless.tasks] [834c1f76] Executing plugin WorkflowTriggerPlugin
+[2026-12-17 07:50:39,320] [INFO] [paperless.tasks] [834c1f76] WorkflowTriggerPlugin completed with: 
+[2026-12-17 07:50:39,321] [DEBUG] [paperless.tasks] [834c1f76] Executing plugin ConsumeTaskPlugin
+[2026-12-17 07:50:39,321] [INFO] [paperless.consumer] [834c1f76] Consuming minutes-dunmoor.pdf
+[2026-12-17 07:50:39,324] [DEBUG] [paperless.consumer] [834c1f76] Detected mime type: application/pdf
+[2026-12-17 07:50:39,349] [DEBUG] [paperless.consumer] [834c1f76] Parser: Paperless-ngx Tesseract OCR Parser v3.6.1
+[2026-12-17 07:50:39,357] [DEBUG] [paperless.consumer] [834c1f76] Parsing minutes-dunmoor.pdf...
+[2026-12-17 07:50:39,442] [INFO] [paperless.consumer] [834c1f76] pdftotext exited 0
+[2026-12-17 07:50:39,556] [DEBUG] [paperless.consumer] [834c1f76] Archive: no - born-digital PDF (text_length=469), ARCHIVE_FILE_GENERATION=auto
+[2026-12-17 07:50:40,255] [INFO] [paperless.parsing.tesseract] [834c1f76] pdftotext exited 0
+[2026-12-17 07:50:40,257] [DEBUG] [paperless.parsing.tesseract] [834c1f76] Text detection: original_has_text=True (text_length=469, mode=auto, produce_archive=False)
+[2026-12-17 07:50:40,257] [DEBUG] [paperless.parsing.tesseract] [834c1f76] Document has text and no archive requested; skipping OCRmyPDF entirely.
+[2026-12-17 07:50:40,258] [DEBUG] [paperless.consumer] [834c1f76] Generating thumbnail for minutes-dunmoor.pdf...
+[2026-12-17 07:50:40,279] [DEBUG] [paperless.parsing] [834c1f76] Execute: pdftoppm -f 1 -l 1 -r 120.9522977576788 -png -singlefile -cropbox /tmp/paperless/paperless-ngxjekv78qq/minutes-dunmoor.pdf /tmp/paperless/paperless-5mtagl86/page1
+[2026-12-17 07:50:41,068] [INFO] [paperless.parsing] [834c1f76] pdftoppm exited 0
+[2026-12-17 07:50:41,491] [WARNING] [paperless.regex] [834c1f76] Regular expression finditer timed out for pattern (\b|(?!=([_-])))(\d{1,2})[\.\/-](\d{1,2})[\.\/-](\d{4}|\d{2})(\b|(?=([_-…
+[2026-12-17 07:50:41,505] [DEBUG] [paperless.classifier] [834c1f76] Document classification model does not exist (yet), not performing automatic matching.
+[2026-12-17 07:50:41,510] [DEBUG] [paperless.consumer] [834c1f76] Saving record to database
+[2026-12-17 07:50:41,511] [DEBUG] [paperless.consumer] [834c1f76] Creation date from st_mtime: 2026-12-17 07:50:19+00:00
+[2026-12-17 07:50:41,605] [DEBUG] [paperless.consumer] [834c1f76] Deleting original file /tmp/paperless/tmpfsahn3ki/minutes-dunmoor.pdf
+[2026-12-17 07:50:41,607] [DEBUG] [paperless.consumer] [834c1f76] Deleting working copy /tmp/paperless/paperless-ngxjekv78qq/minutes-dunmoor.pdf
+[2026-12-17 07:50:41,610] [DEBUG] [paperless.parsing.tesseract] [834c1f76] Cleaning up temporary directory /tmp/paperless/paperless-5mtagl86
+[2026-12-17 07:50:41,618] [INFO] [paperless.consumer] [834c1f76] Document 2026-12-17 minutes-dunmoor consumption finished
+[2026-12-17 07:50:41,624] [INFO] [paperless.tasks] [834c1f76] ConsumeTaskPlugin completed with: {'document_id': 3}
+[2026-12-17 07:50:43,592] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-wda66apn
+[2026-12-17 07:50:43,770] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-d1__ea2w
+[2026-12-17 07:50:44,686] [DEBUG] [paperless.tasks] [3360e164] Executing plugin ConsumerPreflightPlugin
+[2026-12-17 07:50:44,711] [INFO] [paperless.tasks] [3360e164] ConsumerPreflightPlugin completed with no message
+[2026-12-17 07:50:44,712] [DEBUG] [paperless.tasks] [3360e164] Executing plugin AsnCheckPlugin
+[2026-12-17 07:50:44,712] [INFO] [paperless.tasks] [3360e164] AsnCheckPlugin completed with no message
+[2026-12-17 07:50:44,713] [DEBUG] [paperless.tasks] [3360e164] Skipping plugin CollatePlugin
+[2026-12-17 07:50:44,720] [DEBUG] [paperless.tasks] [3360e164] Skipping plugin BarcodePlugin
+[2026-12-17 07:50:44,720] [DEBUG] [paperless.tasks] [3360e164] Executing plugin AsnCheckPlugin
+[2026-12-17 07:50:44,721] [INFO] [paperless.tasks] [3360e164] AsnCheckPlugin completed with no message
+[2026-12-17 07:50:44,721] [DEBUG] [paperless.tasks] [3360e164] Executing plugin WorkflowTriggerPlugin
+[2026-12-17 07:50:44,732] [INFO] [paperless.tasks] [3360e164] WorkflowTriggerPlugin completed with: 
+[2026-12-17 07:50:44,732] [DEBUG] [paperless.tasks] [3360e164] Executing plugin ConsumeTaskPlugin
+[2026-12-17 07:50:44,732] [INFO] [paperless.consumer] [3360e164] Consuming letter-ferndale.jpg
+[2026-12-17 07:50:44,742] [DEBUG] [paperless.consumer] [3360e164] Detected mime type: image/jpeg
+[2026-12-17 07:50:44,812] [DEBUG] [paperless.consumer] [3360e164] Parser: Paperless-ngx Tesseract OCR Parser v3.6.1
+[2026-12-17 07:50:44,824] [DEBUG] [paperless.consumer] [3360e164] Parsing letter-ferndale.jpg...
+[2026-12-17 07:50:44,831] [DEBUG] [paperless.consumer] [3360e164] Archive: yes - image document, ARCHIVE_FILE_GENERATION=auto
+[2026-12-17 07:50:45,461] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-z31b0p8r
+[2026-12-17 07:50:46,007] [DEBUG] [paperless.parsing.tesseract] [3360e164] Text detection: original_has_text=False (text_length=0, mode=auto, produce_archive=True)
+[2026-12-17 07:50:46,008] [DEBUG] [paperless.parsing.tesseract] [3360e164] OCR strategy: full OCR — OCR_MODE=auto
+[2026-12-17 07:50:46,017] [WARNING] [paperless.parsing.tesseract] [3360e164] Error while getting DPI from image /tmp/paperless/paperless-ngx29yi9sjf/letter-ferndale.jpg: 'dpi'
+[2026-12-17 07:50:46,017] [DEBUG] [paperless.parsing.tesseract] [3360e164] Estimated DPI 120 based on image width 1000
+[2026-12-17 07:50:46,017] [DEBUG] [paperless.parsing.tesseract] [3360e164] Calling OCRmyPDF with args: {'input_file_or_options': PosixPath('/tmp/paperless/paperless-ngx29yi9sjf/letter-ferndale.jpg'), 'output_file': PosixPath('/tmp/paperless/paperless-ot1bg68r/archive.pdf'), 'use_threads': True, 'jobs': 8, 'language': 'eng', 'output_type': OutputTypeChoices.PDF_A, 'progress_bar': False, 'color_conversion_strategy': ColorConvertChoices.RGB, 'clean': True, 'deskew': True, 'rotate_pages': True, 'rotate_pages_threshold': 12.0, 'sidecar': PosixPath('/tmp/paperless/paperless-ot1bg68r/sidecar.txt'), 'image_dpi': 120}
+[2026-12-17 07:50:46,396] [WARNING] [ocrmypdf.builtin_plugins.ghostscript] [3360e164] Ghostscript 10.5.1 drops ToUnicode mappings that expand to more than one character while writing PDF/A, so ligatures and conjuncts in complex-script text may not copy or search correctly. Please upgrade to Ghostscript 10.7.0 or later, which fixes this.
+[2026-12-17 07:50:46,414] [INFO] [ocrmypdf._pipeline] [3360e164] Input file is not a PDF, checking if it is an image...
+[2026-12-17 07:50:46,459] [INFO] [ocrmypdf._pipeline] [3360e164] Input file is an image
+[2026-12-17 07:50:46,459] [INFO] [ocrmypdf._pipeline] [3360e164] Image seems valid. Try converting to PDF...
+[2026-12-17 07:50:46,464] [INFO] [ocrmypdf._pipeline] [3360e164] Successfully converted to PDF, processing...
+[2026-12-17 07:50:47,176] [INFO] [ocrmypdf._pipeline] page is facing ⇧, confidence 14.71 - rotation appears correct
+[2026-12-17 07:50:49,080] [INFO] [ocrmypdf._graft] [3360e164] Parsing 1 pages with HocrParser
+[2026-12-17 07:50:50,289] [INFO] [ocrmypdf._pipelines.ocr] [3360e164] Postprocessing...
+[2026-12-17 07:50:50,530] [INFO] [ocrmypdf._pipeline] [3360e164] Image optimization ratio: 1.09 savings: 8.2%
+[2026-12-17 07:50:50,530] [INFO] [ocrmypdf._pipeline] [3360e164] Total file size ratio: 1.21 savings: 17.3%
+[2026-12-17 07:50:50,532] [INFO] [ocrmypdf._pipelines._common] [3360e164] Output file is a PDF/A-2b (as expected)
+[2026-12-17 07:50:50,539] [DEBUG] [paperless.parsing.tesseract] [3360e164] Using text from sidecar file
+[2026-12-17 07:50:50,540] [DEBUG] [paperless.consumer] [3360e164] Generating thumbnail for letter-ferndale.jpg...
+[2026-12-17 07:50:50,610] [DEBUG] [paperless.parsing] [3360e164] Execute: pdftoppm -f 1 -l 1 -r 120.0 -png -singlefile -cropbox /tmp/paperless/paperless-ot1bg68r/archive.pdf /tmp/paperless/paperless-ot1bg68r/page1
+[2026-12-17 07:50:51,251] [INFO] [paperless.parsing] [3360e164] pdftoppm exited 0
+[2026-12-17 07:50:51,538] [DEBUG] [paperless.classifier] [3360e164] Document classification model does not exist (yet), not performing automatic matching.
+[2026-12-17 07:50:51,546] [DEBUG] [paperless.consumer] [3360e164] Saving record to database
+[2026-12-17 07:50:51,547] [DEBUG] [paperless.consumer] [3360e164] Creation date from st_mtime: 2026-12-17 07:50:19+00:00
+[2026-12-17 07:50:51,666] [DEBUG] [paperless.consumer] [3360e164] Deleting original file /tmp/paperless/tmppnhp38el/letter-ferndale.jpg
+[2026-12-17 07:50:51,667] [DEBUG] [paperless.consumer] [3360e164] Deleting working copy /tmp/paperless/paperless-ngx29yi9sjf/letter-ferndale.jpg
+[2026-12-17 07:50:51,670] [DEBUG] [paperless.parsing.tesseract] [3360e164] Cleaning up temporary directory /tmp/paperless/paperless-ot1bg68r
+[2026-12-17 07:50:51,676] [INFO] [paperless.consumer] [3360e164] Document 2026-12-17 letter-ferndale consumption finished
+[2026-12-17 07:50:51,680] [INFO] [paperless.tasks] [3360e164] ConsumeTaskPlugin completed with: {'document_id': 4}
+[2026-12-17 07:50:53,452] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-08c2mhun
+[2026-12-17 07:50:53,465] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-bi2ghw0q
+[2026-12-17 07:50:54,858] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-kiwza3rx
+[2026-12-17 07:50:54,868] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-ltmg1csl
+[2026-12-17 07:50:55,106] [DEBUG] [paperless.tasks] [f968bb05] Executing plugin ConsumerPreflightPlugin
+[2026-12-17 07:50:55,129] [INFO] [paperless.tasks] [f968bb05] ConsumerPreflightPlugin completed with no message
+[2026-12-17 07:50:55,130] [DEBUG] [paperless.tasks] [f968bb05] Executing plugin AsnCheckPlugin
+[2026-12-17 07:50:55,131] [INFO] [paperless.tasks] [f968bb05] AsnCheckPlugin completed with no message
+[2026-12-17 07:50:55,131] [DEBUG] [paperless.tasks] [f968bb05] Skipping plugin CollatePlugin
+[2026-12-17 07:50:55,136] [DEBUG] [paperless.tasks] [f968bb05] Skipping plugin BarcodePlugin
+[2026-12-17 07:50:55,136] [DEBUG] [paperless.tasks] [f968bb05] Executing plugin AsnCheckPlugin
+[2026-12-17 07:50:55,137] [INFO] [paperless.tasks] [f968bb05] AsnCheckPlugin completed with no message
+[2026-12-17 07:50:55,137] [DEBUG] [paperless.tasks] [f968bb05] Executing plugin WorkflowTriggerPlugin
+[2026-12-17 07:50:55,146] [INFO] [paperless.tasks] [f968bb05] WorkflowTriggerPlugin completed with: 
+[2026-12-17 07:50:55,146] [DEBUG] [paperless.tasks] [f968bb05] Executing plugin ConsumeTaskPlugin
+[2026-12-17 07:50:55,147] [INFO] [paperless.consumer] [f968bb05] Consuming invoice-quillfeather.png
+[2026-12-17 07:50:55,150] [DEBUG] [paperless.consumer] [f968bb05] Detected mime type: image/png
+[2026-12-17 07:50:55,232] [DEBUG] [paperless.consumer] [f968bb05] Parser: Paperless-ngx Tesseract OCR Parser v3.6.1
+[2026-12-17 07:50:55,239] [DEBUG] [paperless.consumer] [f968bb05] Parsing invoice-quillfeather.png...
+[2026-12-17 07:50:55,243] [DEBUG] [paperless.consumer] [f968bb05] Archive: yes - image document, ARCHIVE_FILE_GENERATION=auto
+[2026-12-17 07:50:55,933] [DEBUG] [paperless.parsing.tesseract] [f968bb05] Text detection: original_has_text=False (text_length=0, mode=auto, produce_archive=True)
+[2026-12-17 07:50:55,934] [DEBUG] [paperless.parsing.tesseract] [f968bb05] OCR strategy: full OCR — OCR_MODE=auto
+[2026-12-17 07:50:55,947] [WARNING] [paperless.parsing.tesseract] [f968bb05] Error while getting DPI from image /tmp/paperless/paperless-ngx58di60vx/invoice-quillfeather.png: 'dpi'
+[2026-12-17 07:50:55,947] [DEBUG] [paperless.parsing.tesseract] [f968bb05] Estimated DPI 120 based on image width 1000
+[2026-12-17 07:50:55,948] [DEBUG] [paperless.parsing.tesseract] [f968bb05] Calling OCRmyPDF with args: {'input_file_or_options': PosixPath('/tmp/paperless/paperless-ngx58di60vx/invoice-quillfeather.png'), 'output_file': PosixPath('/tmp/paperless/paperless-y6xfj68c/archive.pdf'), 'use_threads': True, 'jobs': 8, 'language': 'eng', 'output_type': OutputTypeChoices.PDF_A, 'progress_bar': False, 'color_conversion_strategy': ColorConvertChoices.RGB, 'clean': True, 'deskew': True, 'rotate_pages': True, 'rotate_pages_threshold': 12.0, 'sidecar': PosixPath('/tmp/paperless/paperless-y6xfj68c/sidecar.txt'), 'image_dpi': 120}
+[2026-12-17 07:50:56,244] [WARNING] [ocrmypdf.builtin_plugins.ghostscript] [f968bb05] Ghostscript 10.5.1 drops ToUnicode mappings that expand to more than one character while writing PDF/A, so ligatures and conjuncts in complex-script text may not copy or search correctly. Please upgrade to Ghostscript 10.7.0 or later, which fixes this.
+[2026-12-17 07:50:56,261] [INFO] [ocrmypdf._pipeline] [f968bb05] Input file is not a PDF, checking if it is an image...
+[2026-12-17 07:50:56,276] [INFO] [ocrmypdf._pipeline] [f968bb05] Input file is an image
+[2026-12-17 07:50:56,276] [INFO] [ocrmypdf._pipeline] [f968bb05] Image seems valid. Try converting to PDF...
+[2026-12-17 07:50:56,287] [INFO] [ocrmypdf._pipeline] [f968bb05] Successfully converted to PDF, processing...
+[2026-12-17 07:50:56,846] [INFO] [ocrmypdf._pipeline] page is facing ⇧, confidence 12.14 - rotation appears correct
+[2026-12-17 07:50:57,959] [INFO] [ocrmypdf._graft] [f968bb05] Parsing 1 pages with HocrParser
+[2026-12-17 07:50:59,062] [INFO] [ocrmypdf._pipelines.ocr] [f968bb05] Postprocessing...
+[2026-12-17 07:50:59,249] [INFO] [ocrmypdf._pipeline] [f968bb05] Image optimization ratio: 1.17 savings: 14.4%
+[2026-12-17 07:50:59,250] [INFO] [ocrmypdf._pipeline] [f968bb05] Total file size ratio: 1.49 savings: 32.8%
+[2026-12-17 07:50:59,252] [INFO] [ocrmypdf._pipelines._common] [f968bb05] Output file is a PDF/A-2b (as expected)
+[2026-12-17 07:50:59,258] [DEBUG] [paperless.parsing.tesseract] [f968bb05] Using text from sidecar file
+[2026-12-17 07:50:59,259] [DEBUG] [paperless.consumer] [f968bb05] Generating thumbnail for invoice-quillfeather.png...
+[2026-12-17 07:50:59,285] [DEBUG] [paperless.parsing] [f968bb05] Execute: pdftoppm -f 1 -l 1 -r 120.0 -png -singlefile -cropbox /tmp/paperless/paperless-y6xfj68c/archive.pdf /tmp/paperless/paperless-y6xfj68c/page1
+[2026-12-17 07:50:59,804] [INFO] [paperless.parsing] [f968bb05] pdftoppm exited 0
+[2026-12-17 07:51:00,169] [WARNING] [paperless.regex] [f968bb05] Regular expression finditer timed out for pattern (\b|(?!=([_-])))(\d{1,2})[\.\/-](\d{1,2})[\.\/-](\d{4}|\d{2})(\b|(?=([_-…
+[2026-12-17 07:51:00,178] [DEBUG] [paperless.classifier] [f968bb05] Document classification model does not exist (yet), not performing automatic matching.
+[2026-12-17 07:51:00,186] [DEBUG] [paperless.consumer] [f968bb05] Saving record to database
+[2026-12-17 07:51:00,187] [DEBUG] [paperless.consumer] [f968bb05] Creation date from st_mtime: 2026-12-17 07:50:19+00:00
+[2026-12-17 07:51:00,294] [DEBUG] [paperless.consumer] [f968bb05] Deleting original file /tmp/paperless/tmphuxgu2xq/invoice-quillfeather.png
+[2026-12-17 07:51:00,295] [DEBUG] [paperless.consumer] [f968bb05] Deleting working copy /tmp/paperless/paperless-ngx58di60vx/invoice-quillfeather.png
+[2026-12-17 07:51:00,297] [DEBUG] [paperless.parsing.tesseract] [f968bb05] Cleaning up temporary directory /tmp/paperless/paperless-y6xfj68c
+[2026-12-17 07:51:00,303] [INFO] [paperless.consumer] [f968bb05] Document 2026-12-17 invoice-quillfeather consumption finished
+[2026-12-17 07:51:00,326] [INFO] [paperless.tasks] [f968bb05] ConsumeTaskPlugin completed with: {'document_id': 5}
+[2026-12-17 07:51:01,883] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-4k8dp95p
+[2026-12-17 07:51:01,892] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-zz551xmj
+[2026-12-17 07:59:38,370] [INFO] [paperless.bulk_edit] Editing PDF of document 3 with 1 operations
+[2026-12-17 07:59:41,199] [DEBUG] [paperless.tasks] [668d0fdf] Executing plugin ConsumerPreflightPlugin
+[2026-12-17 07:59:41,221] [INFO] [paperless.tasks] [668d0fdf] ConsumerPreflightPlugin completed with no message
+[2026-12-17 07:59:41,222] [DEBUG] [paperless.tasks] [668d0fdf] Executing plugin ConsumeTaskPlugin
+[2026-12-17 07:59:41,223] [INFO] [paperless.consumer] [668d0fdf] Consuming 3_edited.pdf
+[2026-12-17 07:59:41,225] [DEBUG] [paperless.consumer] [668d0fdf] Detected mime type: application/pdf
+[2026-12-17 07:59:41,271] [DEBUG] [paperless.consumer] [668d0fdf] Parser: Paperless-ngx Tesseract OCR Parser v3.6.1
+[2026-12-17 07:59:41,282] [DEBUG] [paperless.consumer] [668d0fdf] Parsing 3_edited.pdf...
+[2026-12-17 07:59:41,329] [INFO] [paperless.consumer] [668d0fdf] pdftotext exited 0
+[2026-12-17 07:59:41,416] [DEBUG] [paperless.consumer] [668d0fdf] Archive: no - born-digital PDF (text_length=469), ARCHIVE_FILE_GENERATION=auto
+[2026-12-17 07:59:41,968] [INFO] [paperless.parsing.tesseract] [668d0fdf] pdftotext exited 0
+[2026-12-17 07:59:41,969] [DEBUG] [paperless.parsing.tesseract] [668d0fdf] Text detection: original_has_text=True (text_length=469, mode=auto, produce_archive=False)
+[2026-12-17 07:59:41,969] [DEBUG] [paperless.parsing.tesseract] [668d0fdf] Document has text and no archive requested; skipping OCRmyPDF entirely.
+[2026-12-17 07:59:41,970] [DEBUG] [paperless.consumer] [668d0fdf] Generating thumbnail for 3_edited.pdf...
+[2026-12-17 07:59:41,987] [DEBUG] [paperless.parsing] [668d0fdf] Execute: pdftoppm -f 1 -l 1 -r 120.9522977576788 -png -singlefile -cropbox /tmp/paperless/paperless-ngxjq5mzoi0/3_edited.pdf /tmp/paperless/paperless-9gy713lp/page1
+[2026-12-17 07:59:42,318] [INFO] [paperless.parsing] [668d0fdf] pdftoppm exited 0
+[2026-12-17 07:59:42,682] [DEBUG] [paperless.classifier] [668d0fdf] Document classification model does not exist (yet), not performing automatic matching.
+[2026-12-17 07:59:42,688] [DEBUG] [paperless.consumer] [668d0fdf] Saving record for updated version to database
+[2026-12-17 07:59:42,711] [DEBUG] [paperless.handlers] [668d0fdf] Skipping workflow execution for version document 6
+[2026-12-17 07:59:42,793] [DEBUG] [paperless.consumer] [668d0fdf] Deleting original file /tmp/paperless/tmppmhkpy2h/3_edited.pdf
+[2026-12-17 07:59:42,794] [DEBUG] [paperless.consumer] [668d0fdf] Deleting working copy /tmp/paperless/paperless-ngxjq5mzoi0/3_edited.pdf
+[2026-12-17 07:59:42,796] [DEBUG] [paperless.parsing.tesseract] [668d0fdf] Cleaning up temporary directory /tmp/paperless/paperless-9gy713lp
+[2026-12-17 07:59:42,802] [INFO] [paperless.consumer] [668d0fdf] Document 2026-12-17 minutes-dunmoor consumption finished
+[2026-12-17 07:59:42,806] [INFO] [paperless.tasks] [668d0fdf] ConsumeTaskPlugin completed with: {'document_id': 6}
+[2026-12-17 07:59:42,958] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-m46e5sg9
+[2026-12-17 08:00:06,340] [INFO] [paperless.bulk_edit] Editing PDF of document 6 with 1 operations
+[2026-12-17 08:00:07,197] [DEBUG] [paperless.tasks] [48ffb7c2] Executing plugin ConsumerPreflightPlugin
+[2026-12-17 08:00:07,219] [INFO] [paperless.tasks] [48ffb7c2] ConsumerPreflightPlugin completed with no message
+[2026-12-17 08:00:07,220] [DEBUG] [paperless.tasks] [48ffb7c2] Executing plugin ConsumeTaskPlugin
+[2026-12-17 08:00:07,221] [INFO] [paperless.consumer] [48ffb7c2] Consuming 3_edited.pdf
+[2026-12-17 08:00:07,224] [DEBUG] [paperless.consumer] [48ffb7c2] Detected mime type: application/pdf
+[2026-12-17 08:00:07,265] [DEBUG] [paperless.consumer] [48ffb7c2] Parser: Paperless-ngx Tesseract OCR Parser v3.6.1
+[2026-12-17 08:00:07,270] [DEBUG] [paperless.consumer] [48ffb7c2] Parsing 3_edited.pdf...
+[2026-12-17 08:00:07,300] [INFO] [paperless.consumer] [48ffb7c2] pdftotext exited 0
+[2026-12-17 08:00:07,380] [DEBUG] [paperless.consumer] [48ffb7c2] Archive: no - born-digital PDF (text_length=469), ARCHIVE_FILE_GENERATION=auto
+[2026-12-17 08:00:07,924] [INFO] [paperless.parsing.tesseract] [48ffb7c2] pdftotext exited 0
+[2026-12-17 08:00:07,925] [DEBUG] [paperless.parsing.tesseract] [48ffb7c2] Text detection: original_has_text=True (text_length=469, mode=auto, produce_archive=False)
+[2026-12-17 08:00:07,925] [DEBUG] [paperless.parsing.tesseract] [48ffb7c2] Document has text and no archive requested; skipping OCRmyPDF entirely.
+[2026-12-17 08:00:07,926] [DEBUG] [paperless.consumer] [48ffb7c2] Generating thumbnail for 3_edited.pdf...
+[2026-12-17 08:00:07,942] [DEBUG] [paperless.parsing] [48ffb7c2] Execute: pdftoppm -f 1 -l 1 -r 120.9522977576788 -png -singlefile -cropbox /tmp/paperless/paperless-ngxw7qlu6t0/3_edited.pdf /tmp/paperless/paperless-e8y59lpq/page1
+[2026-12-17 08:00:08,268] [INFO] [paperless.parsing] [48ffb7c2] pdftoppm exited 0
+[2026-12-17 08:00:08,617] [DEBUG] [paperless.classifier] [48ffb7c2] Document classification model does not exist (yet), not performing automatic matching.
+[2026-12-17 08:00:08,624] [DEBUG] [paperless.consumer] [48ffb7c2] Saving record for updated version to database
+[2026-12-17 08:00:08,645] [DEBUG] [paperless.handlers] [48ffb7c2] Skipping workflow execution for version document 7
+[2026-12-17 08:00:08,727] [DEBUG] [paperless.consumer] [48ffb7c2] Deleting original file /tmp/paperless/tmpxy9y2jkw/3_edited.pdf
+[2026-12-17 08:00:08,727] [DEBUG] [paperless.consumer] [48ffb7c2] Deleting working copy /tmp/paperless/paperless-ngxw7qlu6t0/3_edited.pdf
+[2026-12-17 08:00:08,729] [DEBUG] [paperless.parsing.tesseract] [48ffb7c2] Cleaning up temporary directory /tmp/paperless/paperless-e8y59lpq
+[2026-12-17 08:00:08,734] [INFO] [paperless.consumer] [48ffb7c2] Document 2026-12-17 minutes-dunmoor consumption finished
+[2026-12-17 08:00:08,738] [INFO] [paperless.tasks] [48ffb7c2] ConsumeTaskPlugin completed with: {'document_id': 7}
+[2026-12-17 08:00:08,859] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-8r8mwjxl
+[2026-12-17 08:00:44,898] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-2p7w4hoq
+[2026-12-17 08:00:48,461] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-yacdpnlw
+[2026-12-17 08:01:02,038] [INFO] [paperless.consumer] pdftotext exited 0
+[2026-12-17 08:01:02,127] [DEBUG] [paperless.consumer] Archive: no - born-digital PDF (text_length=469), ARCHIVE_FILE_GENERATION=auto
+[2026-12-17 08:01:02,706] [INFO] [paperless.parsing.tesseract] pdftotext exited 0
+[2026-12-17 08:01:02,708] [DEBUG] [paperless.parsing.tesseract] Text detection: original_has_text=True (text_length=469, mode=auto, produce_archive=False)
+[2026-12-17 08:01:02,708] [DEBUG] [paperless.parsing.tesseract] Document has text and no archive requested; skipping OCRmyPDF entirely.
+[2026-12-17 08:01:02,725] [DEBUG] [paperless.parsing] Execute: pdftoppm -f 1 -l 1 -r 120.9522977576788 -png -singlefile -cropbox /usr/src/paperless/media/documents/originals/0000003_v2.pdf /tmp/paperless/paperless-nbno2_q0/page1
+[2026-12-17 08:01:03,038] [INFO] [paperless.parsing] pdftoppm exited 0
+[2026-12-17 08:01:03,241] [INFO] [paperless.tasks] Updating index for document 7 (None)
+[2026-12-17 08:01:03,318] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-nbno2_q0
+[2026-12-17 08:01:34,237] [INFO] [paperless.bulk_edit] Editing PDF of document 7 with 1 operations
+[2026-12-17 08:01:35,371] [DEBUG] [paperless.tasks] [cbf83b26] Executing plugin ConsumerPreflightPlugin
+[2026-12-17 08:01:35,393] [INFO] [paperless.tasks] [cbf83b26] ConsumerPreflightPlugin completed with no message
+[2026-12-17 08:01:35,394] [DEBUG] [paperless.tasks] [cbf83b26] Executing plugin ConsumeTaskPlugin
+[2026-12-17 08:01:35,394] [INFO] [paperless.consumer] [cbf83b26] Consuming 3_edited.pdf
+[2026-12-17 08:01:35,396] [DEBUG] [paperless.consumer] [cbf83b26] Detected mime type: application/pdf
+[2026-12-17 08:01:35,420] [DEBUG] [paperless.consumer] [cbf83b26] Parser: Paperless-ngx Tesseract OCR Parser v3.6.1
+[2026-12-17 08:01:35,426] [DEBUG] [paperless.consumer] [cbf83b26] Parsing 3_edited.pdf...
+[2026-12-17 08:01:35,465] [INFO] [paperless.consumer] [cbf83b26] pdftotext exited 0
+[2026-12-17 08:01:35,705] [DEBUG] [paperless.consumer] [cbf83b26] Archive: no - born-digital PDF (text_length=469), ARCHIVE_FILE_GENERATION=auto
+[2026-12-17 08:01:36,435] [INFO] [paperless.parsing.tesseract] [cbf83b26] pdftotext exited 0
+[2026-12-17 08:01:36,437] [DEBUG] [paperless.parsing.tesseract] [cbf83b26] Text detection: original_has_text=True (text_length=469, mode=auto, produce_archive=False)
+[2026-12-17 08:01:36,438] [DEBUG] [paperless.parsing.tesseract] [cbf83b26] Document has text and no archive requested; skipping OCRmyPDF entirely.
+[2026-12-17 08:01:36,439] [DEBUG] [paperless.consumer] [cbf83b26] Generating thumbnail for 3_edited.pdf...
+[2026-12-17 08:01:36,464] [DEBUG] [paperless.parsing] [cbf83b26] Execute: pdftoppm -f 1 -l 1 -r 120.9522977576788 -png -singlefile -cropbox /tmp/paperless/paperless-ngx1hzk9sci/3_edited.pdf /tmp/paperless/paperless-0msrnbb0/page1
+[2026-12-17 08:01:36,825] [INFO] [paperless.parsing] [cbf83b26] pdftoppm exited 0
+[2026-12-17 08:01:37,269] [WARNING] [paperless.regex] [cbf83b26] Regular expression finditer timed out for pattern (\b|(?!=([_-])))(\d{1,2})[\.\/-](\d{1,2})[\.\/-](\d{4}|\d{2})(\b|(?=([_-…
+[2026-12-17 08:01:37,282] [DEBUG] [paperless.classifier] [cbf83b26] Document classification model does not exist (yet), not performing automatic matching.
+[2026-12-17 08:01:37,289] [DEBUG] [paperless.consumer] [cbf83b26] Saving record for updated version to database
+[2026-12-17 08:01:37,322] [DEBUG] [paperless.handlers] [cbf83b26] Skipping workflow execution for version document 8
+[2026-12-17 08:01:37,417] [DEBUG] [paperless.consumer] [cbf83b26] Deleting original file /tmp/paperless/tmp728h_esx/3_edited.pdf
+[2026-12-17 08:01:37,418] [DEBUG] [paperless.consumer] [cbf83b26] Deleting working copy /tmp/paperless/paperless-ngx1hzk9sci/3_edited.pdf
+[2026-12-17 08:01:37,420] [DEBUG] [paperless.parsing.tesseract] [cbf83b26] Cleaning up temporary directory /tmp/paperless/paperless-0msrnbb0
+[2026-12-17 08:01:37,425] [INFO] [paperless.consumer] [cbf83b26] Document 2026-12-17 minutes-dunmoor consumption finished
+[2026-12-17 08:01:37,431] [INFO] [paperless.tasks] [cbf83b26] ConsumeTaskPlugin completed with: {'document_id': 8}
+[2026-12-17 08:01:37,933] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-nl38yub9
+[2026-12-17 08:01:37,947] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-xc6ln5c2
+[2026-12-17 08:02:08,450] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-j0wiu8ol
+[2026-12-17 08:02:59,956] [INFO] [paperless.consumer] pdftotext exited 0
+[2026-12-17 08:03:00,046] [DEBUG] [paperless.consumer] Archive: no - born-digital PDF (text_length=469), ARCHIVE_FILE_GENERATION=auto
+[2026-12-17 08:03:00,691] [INFO] [paperless.parsing.tesseract] pdftotext exited 0
+[2026-12-17 08:03:00,692] [DEBUG] [paperless.parsing.tesseract] Text detection: original_has_text=True (text_length=469, mode=auto, produce_archive=False)
+[2026-12-17 08:03:00,693] [DEBUG] [paperless.parsing.tesseract] Document has text and no archive requested; skipping OCRmyPDF entirely.
+[2026-12-17 08:03:00,710] [DEBUG] [paperless.parsing] Execute: pdftoppm -f 1 -l 1 -r 120.9522977576788 -png -singlefile -cropbox /usr/src/paperless/media/documents/originals/0000003_v3.pdf /tmp/paperless/paperless-u2szx6ho/page1
+[2026-12-17 08:03:01,032] [INFO] [paperless.parsing] pdftoppm exited 0
+[2026-12-17 08:03:01,217] [INFO] [paperless.tasks] Updating index for document 8 (None)
+[2026-12-17 08:03:01,291] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-u2szx6ho
+[2026-12-17 08:03:46,717] [INFO] [paperless.bulk_edit] Editing PDF of document 8 with 1 operations
+[2026-12-17 08:03:47,740] [DEBUG] [paperless.tasks] [1c9c486b] Executing plugin ConsumerPreflightPlugin
+[2026-12-17 08:03:47,761] [INFO] [paperless.tasks] [1c9c486b] ConsumerPreflightPlugin completed with no message
+[2026-12-17 08:03:47,762] [DEBUG] [paperless.tasks] [1c9c486b] Executing plugin AsnCheckPlugin
+[2026-12-17 08:03:47,763] [INFO] [paperless.tasks] [1c9c486b] AsnCheckPlugin completed with no message
+[2026-12-17 08:03:47,763] [DEBUG] [paperless.tasks] [1c9c486b] Skipping plugin CollatePlugin
+[2026-12-17 08:03:47,769] [DEBUG] [paperless.tasks] [1c9c486b] Skipping plugin BarcodePlugin
+[2026-12-17 08:03:47,769] [DEBUG] [paperless.tasks] [1c9c486b] Executing plugin AsnCheckPlugin
+[2026-12-17 08:03:47,769] [INFO] [paperless.tasks] [1c9c486b] AsnCheckPlugin completed with no message
+[2026-12-17 08:03:47,770] [DEBUG] [paperless.tasks] [1c9c486b] Executing plugin WorkflowTriggerPlugin
+[2026-12-17 08:03:47,777] [INFO] [paperless.tasks] [1c9c486b] WorkflowTriggerPlugin completed with: 
+[2026-12-17 08:03:47,778] [DEBUG] [paperless.tasks] [1c9c486b] Executing plugin ConsumeTaskPlugin
+[2026-12-17 08:03:47,778] [INFO] [paperless.consumer] [1c9c486b] Consuming 3_edit_1.pdf
+[2026-12-17 08:03:47,780] [DEBUG] [paperless.consumer] [1c9c486b] Detected mime type: application/pdf
+[2026-12-17 08:03:47,799] [DEBUG] [paperless.consumer] [1c9c486b] Parser: Paperless-ngx Tesseract OCR Parser v3.6.1
+[2026-12-17 08:03:47,803] [DEBUG] [paperless.consumer] [1c9c486b] Parsing 3_edit_1.pdf...
+[2026-12-17 08:03:47,856] [INFO] [paperless.consumer] [1c9c486b] pdftotext exited 0
+[2026-12-17 08:03:47,939] [DEBUG] [paperless.consumer] [1c9c486b] Archive: no - born-digital PDF (text_length=469), ARCHIVE_FILE_GENERATION=auto
+[2026-12-17 08:03:48,509] [INFO] [paperless.parsing.tesseract] [1c9c486b] pdftotext exited 0
+[2026-12-17 08:03:48,511] [DEBUG] [paperless.parsing.tesseract] [1c9c486b] Text detection: original_has_text=True (text_length=469, mode=auto, produce_archive=False)
+[2026-12-17 08:03:48,511] [DEBUG] [paperless.parsing.tesseract] [1c9c486b] Document has text and no archive requested; skipping OCRmyPDF entirely.
+[2026-12-17 08:03:48,512] [DEBUG] [paperless.consumer] [1c9c486b] Generating thumbnail for 3_edit_1.pdf...
+[2026-12-17 08:03:48,528] [DEBUG] [paperless.parsing] [1c9c486b] Execute: pdftoppm -f 1 -l 1 -r 120.9522977576788 -png -singlefile -cropbox /tmp/paperless/paperless-ngxchdg0vmh/3_edit_1.pdf /tmp/paperless/paperless-a2m6shln/page1
+[2026-12-17 08:03:48,872] [INFO] [paperless.parsing] [1c9c486b] pdftoppm exited 0
+[2026-12-17 08:03:49,225] [DEBUG] [paperless.classifier] [1c9c486b] Document classification model does not exist (yet), not performing automatic matching.
+[2026-12-17 08:03:49,229] [DEBUG] [paperless.consumer] [1c9c486b] Saving record to database
+[2026-12-17 08:03:49,230] [DEBUG] [paperless.consumer] [1c9c486b] Creation date from post_documents parameter: 2026-12-17
+[2026-12-17 08:03:49,232] [DEBUG] [paperless.templating] [1c9c486b] Parsing Workflow Jinja template: minutes-dunmoor
+[2026-12-17 08:03:49,362] [DEBUG] [paperless.consumer] [1c9c486b] Deleting original file /tmp/paperless/tmp577ozlyp/3_edit_1.pdf
+[2026-12-17 08:03:49,363] [DEBUG] [paperless.consumer] [1c9c486b] Deleting working copy /tmp/paperless/paperless-ngxchdg0vmh/3_edit_1.pdf
+[2026-12-17 08:03:49,365] [DEBUG] [paperless.parsing.tesseract] [1c9c486b] Cleaning up temporary directory /tmp/paperless/paperless-a2m6shln
+[2026-12-17 08:03:49,371] [INFO] [paperless.consumer] [1c9c486b] Document 2026-12-17 minutes-dunmoor consumption finished
+[2026-12-17 08:03:49,375] [INFO] [paperless.tasks] [1c9c486b] ConsumeTaskPlugin completed with: {'document_id': 9}
+[2026-12-17 08:03:50,680] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-lvxfmhag
+[2026-12-17 08:04:03,899] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-vye63vmt
+[2026-12-17 08:05:02,109] [INFO] [paperless.tasks] No automatic matching items, not training
+[2026-12-17 08:06:35,640] [DEBUG] [paperless.classifier] Document classification model does not exist (yet), not performing automatic matching.
+[2026-12-17 08:06:35,898] [WARNING] [paperless.regex] Regular expression finditer timed out for pattern (\b|(?!=([_-])))(\d{1,2})[\.\/-](\d{1,2})[\.\/-](\d{4}|\d{2})(\b|(?=([_-…
+[2026-12-17 08:07:01,676] [INFO] [paperless.bulk_edit] Editing PDF of document 8 with 1 operations
+[2026-12-17 08:07:07,512] [DEBUG] [paperless.tasks] [47e309ee] Executing plugin ConsumerPreflightPlugin
+[2026-12-17 08:07:07,528] [INFO] [paperless.tasks] [47e309ee] ConsumerPreflightPlugin completed with no message
+[2026-12-17 08:07:07,529] [DEBUG] [paperless.tasks] [47e309ee] Executing plugin ConsumeTaskPlugin
+[2026-12-17 08:07:07,529] [INFO] [paperless.consumer] [47e309ee] Consuming 3_edited.pdf
+[2026-12-17 08:07:07,531] [DEBUG] [paperless.consumer] [47e309ee] Detected mime type: application/pdf
+[2026-12-17 08:07:07,552] [DEBUG] [paperless.consumer] [47e309ee] Parser: Paperless-ngx Tesseract OCR Parser v3.6.1
+[2026-12-17 08:07:07,556] [DEBUG] [paperless.consumer] [47e309ee] Parsing 3_edited.pdf...
+[2026-12-17 08:07:07,601] [INFO] [paperless.consumer] [47e309ee] pdftotext exited 0
+[2026-12-17 08:07:07,688] [DEBUG] [paperless.consumer] [47e309ee] Archive: no - born-digital PDF (text_length=469), ARCHIVE_FILE_GENERATION=auto
+[2026-12-17 08:07:08,263] [INFO] [paperless.parsing.tesseract] [47e309ee] pdftotext exited 0
+[2026-12-17 08:07:08,264] [DEBUG] [paperless.parsing.tesseract] [47e309ee] Text detection: original_has_text=True (text_length=469, mode=auto, produce_archive=False)
+[2026-12-17 08:07:08,265] [DEBUG] [paperless.parsing.tesseract] [47e309ee] Document has text and no archive requested; skipping OCRmyPDF entirely.
+[2026-12-17 08:07:08,265] [DEBUG] [paperless.consumer] [47e309ee] Generating thumbnail for 3_edited.pdf...
+[2026-12-17 08:07:08,282] [DEBUG] [paperless.parsing] [47e309ee] Execute: pdftoppm -f 1 -l 1 -r 120.9522977576788 -png -singlefile -cropbox /tmp/paperless/paperless-ngxdqj8xqnx/3_edited.pdf /tmp/paperless/paperless-hhamq9ww/page1
+[2026-12-17 08:07:08,628] [INFO] [paperless.parsing] [47e309ee] pdftoppm exited 0
+[2026-12-17 08:07:08,978] [DEBUG] [paperless.classifier] [47e309ee] Document classification model does not exist (yet), not performing automatic matching.
+[2026-12-17 08:07:08,984] [DEBUG] [paperless.consumer] [47e309ee] Saving record for updated version to database
+[2026-12-17 08:07:09,006] [DEBUG] [paperless.handlers] [47e309ee] Skipping workflow execution for version document 10
+[2026-12-17 08:07:09,088] [DEBUG] [paperless.consumer] [47e309ee] Deleting original file /tmp/paperless/tmpfpf_m5ew/3_edited.pdf
+[2026-12-17 08:07:09,089] [DEBUG] [paperless.consumer] [47e309ee] Deleting working copy /tmp/paperless/paperless-ngxdqj8xqnx/3_edited.pdf
+[2026-12-17 08:07:09,090] [DEBUG] [paperless.parsing.tesseract] [47e309ee] Cleaning up temporary directory /tmp/paperless/paperless-hhamq9ww
+[2026-12-17 08:07:09,096] [INFO] [paperless.consumer] [47e309ee] Document 2026-12-17 minutes-dunmoor consumption finished
+[2026-12-17 08:07:09,098] [INFO] [paperless.tasks] [47e309ee] ConsumeTaskPlugin completed with: {'document_id': 10}
+[2026-12-17 08:07:09,232] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-q68iomuc
+[2026-12-17 08:07:34,981] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-g_jr5xhj
+[2026-12-17 08:08:13,812] [DEBUG] [paperless.classifier] Document classification model does not exist (yet), not performing automatic matching.
+[2026-12-17 08:08:42,846] [INFO] [paperless.consumer] pdftotext exited 0
+[2026-12-17 08:08:42,985] [DEBUG] [paperless.consumer] Archive: no - born-digital PDF (text_length=469), ARCHIVE_FILE_GENERATION=auto
+[2026-12-17 08:08:43,556] [INFO] [paperless.parsing.tesseract] pdftotext exited 0
+[2026-12-17 08:08:43,558] [DEBUG] [paperless.parsing.tesseract] Text detection: original_has_text=True (text_length=469, mode=auto, produce_archive=False)
+[2026-12-17 08:08:43,558] [DEBUG] [paperless.parsing.tesseract] Document has text and no archive requested; skipping OCRmyPDF entirely.
+[2026-12-17 08:08:43,575] [DEBUG] [paperless.parsing] Execute: pdftoppm -f 1 -l 1 -r 120.9522977576788 -png -singlefile -cropbox /usr/src/paperless/media/documents/originals/0000003_v4.pdf /tmp/paperless/paperless-h57f4_gr/page1
+[2026-12-17 08:08:43,889] [INFO] [paperless.parsing] pdftoppm exited 0
+[2026-12-17 08:08:44,076] [INFO] [paperless.tasks] Updating index for document 10 (None)
+[2026-12-17 08:08:44,150] [DEBUG] [paperless.parsing.tesseract] Cleaning up temporary directory /tmp/paperless/paperless-h57f4_gr
+[2026-12-17 08:11:27,502] [INFO] [_granian.serve] Stopping worker-1

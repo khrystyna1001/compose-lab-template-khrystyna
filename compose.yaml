@@ -1,0 +1,42 @@
+services:
+  webserver:
+    image: ghcr.io/paperless-ngx/paperless-ngx:3.6.1
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      broker:
+        condition: service_started
+    volumes:
+      - ./data:/usr/src/paperless/data
+      - ./media:/usr/src/paperless/media
+      - ./consume:/usr/src/paperless/consume
+
+  broker:
+    image: valkey/valkey:9-alpine
+    env_file:
+      - .env
+    restart: unless-stopped
+    volumes:
+      - broker-data:/var/lib/valkey
+
+  db:
+    image: postgres:18
+    env_file:
+      - .env
+    volumes:
+      - db-data:/var/lib/postgresql
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  db-data:
+  broker-data:

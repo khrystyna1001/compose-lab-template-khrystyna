@@ -1,0 +1,874 @@
+[2026-12-17 07:43:02,870] [DEBUG] [celery.utils.functional] 
+def update_document_in_llm_index(document):
+    return 1
+
+[2026-12-17 07:43:02,873] [DEBUG] [celery.utils.functional] 
+def empty_trash(doc_ids=0):
+    return 1
+
+[2026-12-17 07:43:02,873] [DEBUG] [celery.utils.functional] 
+def cleanup_expired_share_link_bundles():
+    return 1
+
+[2026-12-17 07:43:02,888] [DEBUG] [celery.utils.functional] 
+def execute_bulk_operation(operation, document_ids, parameters, user_id, trigger_source=0):
+    return 1
+
+[2026-12-17 07:43:02,889] [DEBUG] [celery.utils.functional] 
+def delete(doc_ids):
+    return 1
+
+[2026-12-17 07:43:02,890] [DEBUG] [celery.utils.functional] 
+def backend_cleanup():
+    return 1
+
+[2026-12-17 07:43:02,891] [DEBUG] [celery.utils.functional] 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+[2026-12-17 07:43:02,891] [DEBUG] [celery.utils.functional] 
+def remove_document_from_index(self, doc_id):
+    return 1
+
+[2026-12-17 07:43:02,892] [DEBUG] [celery.utils.functional] 
+def llmindex_index(*, iter_wrapper="0", rebuild="1"):
+    return 1
+
+[2026-12-17 07:43:02,893] [DEBUG] [celery.utils.functional] 
+def update_document_content_maybe_archive_file(document_id, *, remote_ocr="0"):
+    return 1
+
+[2026-12-17 07:43:02,894] [DEBUG] [celery.utils.functional] 
+def remove_document_from_llm_index(document):
+    return 1
+
+[2026-12-17 07:43:02,894] [DEBUG] [celery.utils.functional] 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+[2026-12-17 07:43:02,895] [DEBUG] [celery.utils.functional] 
+def apply_mail_action(result, rule_id, message_uid, message_subject, message_date, uid_validity=0):
+    return 1
+
+[2026-12-17 07:43:02,896] [DEBUG] [celery.utils.functional] 
+def clear_expired_sessions():
+    return 1
+
+[2026-12-17 07:43:02,896] [DEBUG] [celery.utils.functional] 
+def sanity_check(*, raise_on_error="0"):
+    return 1
+
+[2026-12-17 07:43:02,897] [DEBUG] [celery.utils.functional] 
+def xmap(task, it):
+    return 1
+
+[2026-12-17 07:43:02,897] [DEBUG] [celery.utils.functional] 
+def check_scheduled_workflows():
+    return 1
+
+[2026-12-17 07:43:02,898] [DEBUG] [celery.utils.functional] 
+def process_cf_select_update(custom_field):
+    return 1
+
+[2026-12-17 07:43:02,898] [DEBUG] [celery.utils.functional] 
+def send_webhook(url, data, headers, files, *, as_json="0"):
+    return 1
+
+[2026-12-17 07:43:02,899] [DEBUG] [celery.utils.functional] 
+def xstarmap(task, it):
+    return 1
+
+[2026-12-17 07:43:02,900] [DEBUG] [celery.utils.functional] 
+def restore_archive_serial_numbers_task(self, backup, *args, **kwargs):
+    return 1
+
+[2026-12-17 07:43:02,900] [DEBUG] [celery.utils.functional] 
+def apply_ai_suggestions(self, action_id, document_id):
+    return 1
+
+[2026-12-17 07:43:02,901] [DEBUG] [celery.utils.functional] 
+def process_mail_accounts(self, account_ids=0):
+    return 1
+
+[2026-12-17 07:43:02,901] [DEBUG] [celery.utils.functional] 
+def chunks(task, it, n):
+    return 1
+
+[2026-12-17 07:43:02,902] [DEBUG] [celery.utils.functional] 
+def index_optimize():
+    return 1
+
+[2026-12-17 07:43:02,902] [DEBUG] [celery.utils.functional] 
+def build_share_link_bundle(bundle_id):
+    return 1
+
+[2026-12-17 07:43:02,903] [DEBUG] [celery.utils.functional] 
+def train_classifier(*, status_callback="0"):
+    return 1
+
+[2026-12-17 07:43:02,904] [DEBUG] [celery.utils.functional] 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+[2026-12-17 07:43:02,904] [DEBUG] [celery.utils.functional] 
+def error_callback(request, exc, tb, rule_id, message_uid, message_subject, message_date, uid_validity=0):
+    return 1
+
+[2026-12-17 07:43:02,906] [DEBUG] [celery.utils.functional] 
+def bulk_update_documents(document_ids):
+    return 1
+
+[2026-12-17 07:43:02,906] [DEBUG] [celery.utils.functional] 
+def chain(*args, **kwargs):
+    return 1
+
+[2026-12-17 07:43:02,907] [DEBUG] [celery.utils.functional] 
+def run_workflows_for_documents(document_ids, workflow_id, *, filter_documents="0"):
+    return 1
+
+[2026-12-17 07:43:02,907] [DEBUG] [celery.utils.functional] 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+[2026-12-17 07:43:02,908] [DEBUG] [celery.utils.functional] 
+def index_document(self, document_id):
+    return 1
+
+[2026-12-17 07:43:02,909] [DEBUG] [celery.utils.functional] 
+def consume_file(self, input_doc, overrides=0):
+    return 1
+
+[2026-12-17 07:43:02,920] [DEBUG] [celery.utils.functional] 
+def update_document_in_llm_index(document):
+    return 1
+
+[2026-12-17 07:43:02,922] [DEBUG] [celery.utils.functional] 
+def cleanup_expired_share_link_bundles():
+    return 1
+
+[2026-12-17 07:43:02,924] [DEBUG] [celery.utils.functional] 
+def delete(doc_ids):
+    return 1
+
+[2026-12-17 07:43:02,938] [DEBUG] [celery.utils.functional] 
+def execute_bulk_operation(operation, document_ids, parameters, user_id, trigger_source=0):
+    return 1
+
+[2026-12-17 07:43:02,940] [DEBUG] [celery.utils.functional] 
+def backend_cleanup():
+    return 1
+
+[2026-12-17 07:43:02,940] [DEBUG] [celery.utils.functional] 
+def llmindex_index(*, iter_wrapper="0", rebuild="1"):
+    return 1
+
+[2026-12-17 07:43:02,942] [DEBUG] [celery.utils.functional] 
+def update_document_content_maybe_archive_file(document_id, *, remote_ocr="0"):
+    return 1
+
+[2026-12-17 07:43:02,945] [DEBUG] [celery.utils.functional] 
+def remove_document_from_index(self, doc_id):
+    return 1
+
+[2026-12-17 07:43:02,947] [DEBUG] [celery.utils.functional] 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+[2026-12-17 07:43:02,950] [DEBUG] [celery.utils.functional] 
+def remove_document_from_llm_index(document):
+    return 1
+
+[2026-12-17 07:43:02,954] [DEBUG] [celery.utils.functional] 
+def apply_mail_action(result, rule_id, message_uid, message_subject, message_date, uid_validity=0):
+    return 1
+
+[2026-12-17 07:43:02,956] [DEBUG] [celery.utils.functional] 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+[2026-12-17 07:43:02,955] [DEBUG] [celery.beat] Setting default socket timeout to 30
+[2026-12-17 07:43:02,956] [DEBUG] [celery.utils.functional] 
+def check_scheduled_workflows():
+    return 1
+
+[2026-12-17 07:43:02,957] [INFO] [celery.beat] beat: Starting...
+[2026-12-17 07:43:02,957] [DEBUG] [celery.utils.functional] 
+def process_cf_select_update(custom_field):
+    return 1
+
+[2026-12-17 07:43:02,959] [DEBUG] [celery.utils.functional] 
+def send_webhook(url, data, headers, files, *, as_json="0"):
+    return 1
+
+[2026-12-17 07:43:02,959] [DEBUG] [celery.utils.functional] 
+def sanity_check(*, raise_on_error="0"):
+    return 1
+
+[2026-12-17 07:43:02,960] [DEBUG] [celery.utils.functional] 
+def clear_expired_sessions():
+    return 1
+
+[2026-12-17 07:43:02,960] [DEBUG] [celery.utils.functional] 
+def xmap(task, it):
+    return 1
+
+[2026-12-17 07:43:02,961] [DEBUG] [celery.utils.functional] 
+def apply_ai_suggestions(self, action_id, document_id):
+    return 1
+
+[2026-12-17 07:43:02,962] [DEBUG] [celery.utils.functional] 
+def xstarmap(task, it):
+    return 1
+
+[2026-12-17 07:43:02,962] [DEBUG] [celery.utils.functional] 
+def restore_archive_serial_numbers_task(self, backup, *args, **kwargs):
+    return 1
+
+[2026-12-17 07:43:02,963] [DEBUG] [celery.utils.functional] 
+def process_mail_accounts(self, account_ids=0):
+    return 1
+
+[2026-12-17 07:43:02,964] [DEBUG] [celery.utils.functional] 
+def chunks(task, it, n):
+    return 1
+
+[2026-12-17 07:43:02,964] [DEBUG] [celery.utils.functional] 
+def index_optimize():
+    return 1
+
+[2026-12-17 07:43:02,966] [DEBUG] [celery.utils.functional] 
+def build_share_link_bundle(bundle_id):
+    return 1
+
+[2026-12-17 07:43:02,966] [DEBUG] [celery.utils.functional] 
+def train_classifier(*, status_callback="0"):
+    return 1
+
+[2026-12-17 07:43:02,967] [DEBUG] [celery.utils.functional] 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+[2026-12-17 07:43:02,967] [DEBUG] [celery.utils.functional] 
+def run_workflows_for_documents(document_ids, workflow_id, *, filter_documents="0"):
+    return 1
+
+[2026-12-17 07:43:02,969] [DEBUG] [celery.utils.functional] 
+def error_callback(request, exc, tb, rule_id, message_uid, message_subject, message_date, uid_validity=0):
+    return 1
+
+[2026-12-17 07:43:02,970] [DEBUG] [celery.utils.functional] 
+def bulk_update_documents(document_ids):
+    return 1
+
+[2026-12-17 07:43:02,971] [DEBUG] [celery.utils.functional] 
+def chain(*args, **kwargs):
+    return 1
+
+[2026-12-17 07:43:02,972] [DEBUG] [celery.utils.functional] 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+[2026-12-17 07:43:02,973] [DEBUG] [celery.utils.functional] 
+def index_document(self, document_id):
+    return 1
+
+[2026-12-17 07:43:02,974] [DEBUG] [celery.utils.functional] 
+def empty_trash(doc_ids=0):
+    return 1
+
+[2026-12-17 07:43:02,974] [DEBUG] [celery.utils.functional] 
+def consume_file(self, input_doc, overrides=0):
+    return 1
+
+[2026-12-17 07:43:03,009] [DEBUG] [celery.bootsteps] | Worker: Preparing bootsteps.
+[2026-12-17 07:43:03,012] [DEBUG] [celery.bootsteps] | Worker: Building graph...
+[2026-12-17 07:43:03,013] [DEBUG] [celery.bootsteps] | Worker: New boot order: {Beat, StateDB, Timer, Hub, Pool, Autoscaler, Consumer}
+[2026-12-17 07:43:03,022] [DEBUG] [celery.bootsteps] | Consumer: Preparing bootsteps.
+[2026-12-17 07:43:03,023] [DEBUG] [celery.bootsteps] | Consumer: Building graph...
+[2026-12-17 07:43:03,032] [DEBUG] [celery.beat] Current schedule:
+<ScheduleEntry: Train the classifier documents.tasks.train_classifier() <crontab: 5 */1 * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Rebuild LLM index documents.tasks.llmindex_index() <crontab: 10 2 * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Empty trash documents.tasks.empty_trash() <crontab: 0 1 * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Cleanup expired share link bundles documents.tasks.cleanup_expired_share_link_bundles() <crontab: 0 2 * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Optimize the index documents.tasks.index_optimize() <crontab: 0 0 * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Check all e-mail accounts paperless_mail.tasks.process_mail_accounts() <crontab: 3,13,23,33,43,53 * * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Perform sanity check documents.tasks.sanity_check() <crontab: 30 0 * * sun (m/h/dM/MY/d)>
+<ScheduleEntry: Clear expired sessions documents.tasks.clear_expired_sessions() <crontab: 0 3 * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Check and run scheduled workflows documents.tasks.check_scheduled_workflows() <crontab: 5 */1 * * * (m/h/dM/MY/d)>
+[2026-12-17 07:43:03,032] [DEBUG] [celery.beat] beat: Ticking with max interval->5.00 minutes
+[2026-12-17 07:43:03,036] [DEBUG] [celery.beat] beat: Waking up in 5.00 minutes.
+[2026-12-17 07:43:03,041] [DEBUG] [celery.bootsteps] | Consumer: New boot order: {Connection, Agent, Events, Mingle, Tasks, DelayedDelivery, Control, Gossip, Heart, event loop}
+[2026-12-17 07:43:03,059] [DEBUG] [celery.bootsteps] | Worker: Starting Hub
+[2026-12-17 07:43:03,060] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:43:03,060] [DEBUG] [celery.bootsteps] | Worker: Starting Pool
+[2026-12-17 07:43:03,172] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:43:03,174] [DEBUG] [celery.bootsteps] | Worker: Starting Consumer
+[2026-12-17 07:43:03,175] [DEBUG] [celery.bootsteps] | Consumer: Starting Connection
+[2026-12-17 07:43:03,210] [INFO] [celery.worker.consumer.connection] Connected to redis://:**@broker:6379//
+[2026-12-17 07:43:03,211] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:43:03,212] [DEBUG] [celery.bootsteps] | Consumer: Starting Events
+[2026-12-17 07:43:03,217] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:43:03,218] [DEBUG] [celery.bootsteps] | Consumer: Starting Tasks
+[2026-12-17 07:43:03,229] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:43:03,230] [DEBUG] [celery.bootsteps] | Consumer: Starting Control
+[2026-12-17 07:43:03,238] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:43:03,239] [DEBUG] [celery.bootsteps] | Consumer: Starting Heart
+[2026-12-17 07:43:03,244] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:43:03,245] [DEBUG] [celery.bootsteps] | Consumer: Starting event loop
+[2026-12-17 07:43:03,246] [DEBUG] [celery.bootsteps] | Worker: Hub.register Pool...
+[2026-12-17 07:43:03,251] [INFO] [celery.apps.worker] celery@f9cb3690456e ready.
+[2026-12-17 07:43:03,252] [DEBUG] [kombu.common] basic.qos: prefetch_count->4
+[2026-12-17 07:44:17,793] [DEBUG] [celery.utils.functional] 
+def update_document_in_llm_index(document):
+    return 1
+
+[2026-12-17 07:44:17,797] [DEBUG] [celery.utils.functional] 
+def empty_trash(doc_ids=0):
+    return 1
+
+[2026-12-17 07:44:17,799] [DEBUG] [celery.utils.functional] 
+def cleanup_expired_share_link_bundles():
+    return 1
+
+[2026-12-17 07:44:17,825] [DEBUG] [celery.utils.functional] 
+def execute_bulk_operation(operation, document_ids, parameters, user_id, trigger_source=0):
+    return 1
+
+[2026-12-17 07:44:17,827] [DEBUG] [celery.utils.functional] 
+def delete(doc_ids):
+    return 1
+
+[2026-12-17 07:44:17,829] [DEBUG] [celery.utils.functional] 
+def backend_cleanup():
+    return 1
+
+[2026-12-17 07:44:17,831] [DEBUG] [celery.utils.functional] 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+[2026-12-17 07:44:17,832] [DEBUG] [celery.utils.functional] 
+def remove_document_from_index(self, doc_id):
+    return 1
+
+[2026-12-17 07:44:17,834] [DEBUG] [celery.utils.functional] 
+def llmindex_index(*, iter_wrapper="0", rebuild="1"):
+    return 1
+
+[2026-12-17 07:44:17,836] [DEBUG] [celery.utils.functional] 
+def update_document_content_maybe_archive_file(document_id, *, remote_ocr="0"):
+    return 1
+
+[2026-12-17 07:44:17,838] [DEBUG] [celery.utils.functional] 
+def remove_document_from_llm_index(document):
+    return 1
+
+[2026-12-17 07:44:17,839] [DEBUG] [celery.utils.functional] 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+[2026-12-17 07:44:17,841] [DEBUG] [celery.utils.functional] 
+def apply_mail_action(result, rule_id, message_uid, message_subject, message_date, uid_validity=0):
+    return 1
+
+[2026-12-17 07:44:17,841] [DEBUG] [celery.utils.functional] 
+def clear_expired_sessions():
+    return 1
+
+[2026-12-17 07:44:17,842] [DEBUG] [celery.utils.functional] 
+def sanity_check(*, raise_on_error="0"):
+    return 1
+
+[2026-12-17 07:44:17,843] [DEBUG] [celery.utils.functional] 
+def xmap(task, it):
+    return 1
+
+[2026-12-17 07:44:17,844] [DEBUG] [celery.utils.functional] 
+def check_scheduled_workflows():
+    return 1
+
+[2026-12-17 07:44:17,844] [DEBUG] [celery.utils.functional] 
+def process_cf_select_update(custom_field):
+    return 1
+
+[2026-12-17 07:44:17,845] [DEBUG] [celery.utils.functional] 
+def send_webhook(url, data, headers, files, *, as_json="0"):
+    return 1
+
+[2026-12-17 07:44:17,846] [DEBUG] [celery.utils.functional] 
+def xstarmap(task, it):
+    return 1
+
+[2026-12-17 07:44:17,846] [DEBUG] [celery.utils.functional] 
+def restore_archive_serial_numbers_task(self, backup, *args, **kwargs):
+    return 1
+
+[2026-12-17 07:44:17,847] [DEBUG] [celery.utils.functional] 
+def apply_ai_suggestions(self, action_id, document_id):
+    return 1
+
+[2026-12-17 07:44:17,849] [DEBUG] [celery.utils.functional] 
+def process_mail_accounts(self, account_ids=0):
+    return 1
+
+[2026-12-17 07:44:17,850] [DEBUG] [celery.utils.functional] 
+def chunks(task, it, n):
+    return 1
+
+[2026-12-17 07:44:17,851] [DEBUG] [celery.utils.functional] 
+def index_optimize():
+    return 1
+
+[2026-12-17 07:44:17,852] [DEBUG] [celery.utils.functional] 
+def build_share_link_bundle(bundle_id):
+    return 1
+
+[2026-12-17 07:44:17,853] [DEBUG] [celery.utils.functional] 
+def train_classifier(*, status_callback="0"):
+    return 1
+
+[2026-12-17 07:44:17,854] [DEBUG] [celery.utils.functional] 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+[2026-12-17 07:44:17,855] [DEBUG] [celery.utils.functional] 
+def error_callback(request, exc, tb, rule_id, message_uid, message_subject, message_date, uid_validity=0):
+    return 1
+
+[2026-12-17 07:44:17,856] [DEBUG] [celery.utils.functional] 
+def bulk_update_documents(document_ids):
+    return 1
+
+[2026-12-17 07:44:17,857] [DEBUG] [celery.utils.functional] 
+def chain(*args, **kwargs):
+    return 1
+
+[2026-12-17 07:44:17,858] [DEBUG] [celery.utils.functional] 
+def run_workflows_for_documents(document_ids, workflow_id, *, filter_documents="0"):
+    return 1
+
+[2026-12-17 07:44:17,859] [DEBUG] [celery.utils.functional] 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+[2026-12-17 07:44:17,860] [DEBUG] [celery.utils.functional] 
+def index_document(self, document_id):
+    return 1
+
+[2026-12-17 07:44:17,860] [DEBUG] [celery.utils.functional] 
+def consume_file(self, input_doc, overrides=0):
+    return 1
+
+[2026-12-17 07:44:17,884] [DEBUG] [celery.utils.functional] 
+def update_document_in_llm_index(document):
+    return 1
+
+[2026-12-17 07:44:17,887] [DEBUG] [celery.utils.functional] 
+def cleanup_expired_share_link_bundles():
+    return 1
+
+[2026-12-17 07:44:17,889] [DEBUG] [celery.utils.functional] 
+def delete(doc_ids):
+    return 1
+
+[2026-12-17 07:44:17,923] [DEBUG] [celery.utils.functional] 
+def execute_bulk_operation(operation, document_ids, parameters, user_id, trigger_source=0):
+    return 1
+
+[2026-12-17 07:44:17,926] [DEBUG] [celery.utils.functional] 
+def backend_cleanup():
+    return 1
+
+[2026-12-17 07:44:17,929] [DEBUG] [celery.utils.functional] 
+def llmindex_index(*, iter_wrapper="0", rebuild="1"):
+    return 1
+
+[2026-12-17 07:44:17,930] [DEBUG] [celery.utils.functional] 
+def update_document_content_maybe_archive_file(document_id, *, remote_ocr="0"):
+    return 1
+
+[2026-12-17 07:44:17,931] [DEBUG] [celery.utils.functional] 
+def remove_document_from_index(self, doc_id):
+    return 1
+
+[2026-12-17 07:44:17,932] [DEBUG] [celery.utils.functional] 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+[2026-12-17 07:44:17,933] [DEBUG] [celery.utils.functional] 
+def remove_document_from_llm_index(document):
+    return 1
+
+[2026-12-17 07:44:17,934] [DEBUG] [celery.utils.functional] 
+def apply_mail_action(result, rule_id, message_uid, message_subject, message_date, uid_validity=0):
+    return 1
+
+[2026-12-17 07:44:17,935] [DEBUG] [celery.utils.functional] 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+[2026-12-17 07:44:17,936] [DEBUG] [celery.beat] Setting default socket timeout to 30
+[2026-12-17 07:44:17,937] [INFO] [celery.beat] beat: Starting...
+[2026-12-17 07:44:17,938] [DEBUG] [celery.utils.functional] 
+def check_scheduled_workflows():
+    return 1
+
+[2026-12-17 07:44:17,939] [DEBUG] [celery.utils.functional] 
+def process_cf_select_update(custom_field):
+    return 1
+
+[2026-12-17 07:44:17,941] [DEBUG] [celery.utils.functional] 
+def send_webhook(url, data, headers, files, *, as_json="0"):
+    return 1
+
+[2026-12-17 07:44:17,944] [DEBUG] [celery.utils.functional] 
+def sanity_check(*, raise_on_error="0"):
+    return 1
+
+[2026-12-17 07:44:17,948] [DEBUG] [celery.utils.functional] 
+def clear_expired_sessions():
+    return 1
+
+[2026-12-17 07:44:17,951] [DEBUG] [celery.utils.functional] 
+def xmap(task, it):
+    return 1
+
+[2026-12-17 07:44:17,953] [DEBUG] [celery.utils.functional] 
+def apply_ai_suggestions(self, action_id, document_id):
+    return 1
+
+[2026-12-17 07:44:17,954] [DEBUG] [celery.utils.functional] 
+def xstarmap(task, it):
+    return 1
+
+[2026-12-17 07:44:17,955] [DEBUG] [celery.utils.functional] 
+def restore_archive_serial_numbers_task(self, backup, *args, **kwargs):
+    return 1
+
+[2026-12-17 07:44:17,957] [DEBUG] [celery.utils.functional] 
+def process_mail_accounts(self, account_ids=0):
+    return 1
+
+[2026-12-17 07:44:17,958] [DEBUG] [celery.utils.functional] 
+def chunks(task, it, n):
+    return 1
+
+[2026-12-17 07:44:17,959] [DEBUG] [celery.utils.functional] 
+def index_optimize():
+    return 1
+
+[2026-12-17 07:44:17,961] [DEBUG] [celery.utils.functional] 
+def build_share_link_bundle(bundle_id):
+    return 1
+
+[2026-12-17 07:44:17,963] [DEBUG] [celery.utils.functional] 
+def train_classifier(*, status_callback="0"):
+    return 1
+
+[2026-12-17 07:44:17,965] [DEBUG] [celery.utils.functional] 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+[2026-12-17 07:44:17,969] [DEBUG] [celery.utils.functional] 
+def run_workflows_for_documents(document_ids, workflow_id, *, filter_documents="0"):
+    return 1
+
+[2026-12-17 07:44:17,973] [DEBUG] [celery.utils.functional] 
+def error_callback(request, exc, tb, rule_id, message_uid, message_subject, message_date, uid_validity=0):
+    return 1
+
+[2026-12-17 07:44:17,976] [DEBUG] [celery.utils.functional] 
+def bulk_update_documents(document_ids):
+    return 1
+
+[2026-12-17 07:44:17,978] [DEBUG] [celery.utils.functional] 
+def chain(*args, **kwargs):
+    return 1
+
+[2026-12-17 07:44:17,979] [DEBUG] [celery.utils.functional] 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+[2026-12-17 07:44:17,980] [DEBUG] [celery.utils.functional] 
+def index_document(self, document_id):
+    return 1
+
+[2026-12-17 07:44:17,981] [DEBUG] [celery.utils.functional] 
+def empty_trash(doc_ids=0):
+    return 1
+
+[2026-12-17 07:44:17,982] [DEBUG] [celery.utils.functional] 
+def consume_file(self, input_doc, overrides=0):
+    return 1
+
+[2026-12-17 07:44:18,023] [DEBUG] [celery.beat] Current schedule:
+<ScheduleEntry: Train the classifier documents.tasks.train_classifier() <crontab: 5 */1 * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Rebuild LLM index documents.tasks.llmindex_index() <crontab: 10 2 * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Empty trash documents.tasks.empty_trash() <crontab: 0 1 * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Cleanup expired share link bundles documents.tasks.cleanup_expired_share_link_bundles() <crontab: 0 2 * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Optimize the index documents.tasks.index_optimize() <crontab: 0 0 * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Check all e-mail accounts paperless_mail.tasks.process_mail_accounts() <crontab: 3,13,23,33,43,53 * * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Perform sanity check documents.tasks.sanity_check() <crontab: 30 0 * * sun (m/h/dM/MY/d)>
+<ScheduleEntry: Clear expired sessions documents.tasks.clear_expired_sessions() <crontab: 0 3 * * * (m/h/dM/MY/d)>
+<ScheduleEntry: Check and run scheduled workflows documents.tasks.check_scheduled_workflows() <crontab: 5 */1 * * * (m/h/dM/MY/d)>
+[2026-12-17 07:44:18,023] [DEBUG] [celery.beat] beat: Ticking with max interval->5.00 minutes
+[2026-12-17 07:44:18,029] [DEBUG] [celery.beat] beat: Waking up in 5.00 minutes.
+[2026-12-17 07:44:18,040] [DEBUG] [celery.bootsteps] | Worker: Preparing bootsteps.
+[2026-12-17 07:44:18,043] [DEBUG] [celery.bootsteps] | Worker: Building graph...
+[2026-12-17 07:44:18,044] [DEBUG] [celery.bootsteps] | Worker: New boot order: {Timer, Hub, Pool, Autoscaler, Beat, StateDB, Consumer}
+[2026-12-17 07:44:18,052] [DEBUG] [celery.bootsteps] | Consumer: Preparing bootsteps.
+[2026-12-17 07:44:18,054] [DEBUG] [celery.bootsteps] | Consumer: Building graph...
+[2026-12-17 07:44:18,077] [DEBUG] [celery.bootsteps] | Consumer: New boot order: {Connection, Events, Mingle, Gossip, Heart, Agent, Tasks, Control, DelayedDelivery, event loop}
+[2026-12-17 07:44:18,107] [DEBUG] [celery.bootsteps] | Worker: Starting Hub
+[2026-12-17 07:44:18,108] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:44:18,109] [DEBUG] [celery.bootsteps] | Worker: Starting Pool
+[2026-12-17 07:44:18,270] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:44:18,272] [DEBUG] [celery.bootsteps] | Worker: Starting Consumer
+[2026-12-17 07:44:18,273] [DEBUG] [celery.bootsteps] | Consumer: Starting Connection
+[2026-12-17 07:44:18,295] [INFO] [celery.worker.consumer.connection] Connected to redis://:**@broker:6379//
+[2026-12-17 07:44:18,297] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:44:18,299] [DEBUG] [celery.bootsteps] | Consumer: Starting Events
+[2026-12-17 07:44:18,305] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:44:18,306] [DEBUG] [celery.bootsteps] | Consumer: Starting Heart
+[2026-12-17 07:44:18,313] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:44:18,314] [DEBUG] [celery.bootsteps] | Consumer: Starting Tasks
+[2026-12-17 07:44:18,323] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:44:18,324] [DEBUG] [celery.bootsteps] | Consumer: Starting Control
+[2026-12-17 07:44:18,329] [DEBUG] [celery.bootsteps] ^-- substep ok
+[2026-12-17 07:44:18,329] [DEBUG] [celery.bootsteps] | Consumer: Starting event loop
+[2026-12-17 07:44:18,330] [DEBUG] [celery.bootsteps] | Worker: Hub.register Pool...
+[2026-12-17 07:44:18,331] [INFO] [celery.apps.worker] celery@c86a4fd4a333 ready.
+[2026-12-17 07:44:18,332] [DEBUG] [kombu.common] basic.qos: prefetch_count->4
+[2026-12-17 07:49:18,031] [DEBUG] [celery.beat] beat: Synchronizing schedule...
+[2026-12-17 07:49:18,050] [DEBUG] [celery.beat] beat: Waking up in 3.70 minutes.
+[2026-12-17 07:50:19,298] [DEBUG] [celery.utils.functional] 
+def train_classifier(*, status_callback="0"):
+    return 1
+
+[2026-12-17 07:50:19,305] [DEBUG] [celery.utils.functional] 
+def run_workflows_for_documents(document_ids, workflow_id, *, filter_documents="0"):
+    return 1
+
+[2026-12-17 07:50:19,306] [DEBUG] [celery.utils.functional] 
+def bulk_update_documents(document_ids):
+    return 1
+
+[2026-12-17 07:50:19,306] [DEBUG] [celery.utils.functional] 
+def delete(doc_ids):
+    return 1
+
+[2026-12-17 07:50:19,307] [DEBUG] [celery.utils.functional] 
+def execute_bulk_operation(operation, document_ids, parameters, user_id, trigger_source=0):
+    return 1
+
+[2026-12-17 07:50:19,307] [DEBUG] [celery.utils.functional] 
+def apply_mail_action(result, rule_id, message_uid, message_subject, message_date, uid_validity=0):
+    return 1
+
+[2026-12-17 07:50:19,308] [DEBUG] [celery.utils.functional] 
+def backend_cleanup():
+    return 1
+
+[2026-12-17 07:50:19,309] [DEBUG] [celery.utils.functional] 
+def update_document_in_llm_index(document):
+    return 1
+
+[2026-12-17 07:50:19,309] [DEBUG] [celery.utils.functional] 
+def index_document(self, document_id):
+    return 1
+
+[2026-12-17 07:50:19,310] [DEBUG] [celery.utils.functional] 
+def empty_trash(doc_ids=0):
+    return 1
+
+[2026-12-17 07:50:19,310] [DEBUG] [celery.utils.functional] 
+def cleanup_expired_share_link_bundles():
+    return 1
+
+[2026-12-17 07:50:19,311] [DEBUG] [celery.utils.functional] 
+def consume_file(self, input_doc, overrides=0):
+    return 1
+
+[2026-12-17 07:50:19,312] [DEBUG] [celery.utils.functional] 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+[2026-12-17 07:50:19,315] [DEBUG] [celery.utils.functional] 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+[2026-12-17 07:50:19,316] [DEBUG] [celery.utils.functional] 
+def process_cf_select_update(custom_field):
+    return 1
+
+[2026-12-17 07:50:19,316] [DEBUG] [celery.utils.functional] 
+def xmap(task, it):
+    return 1
+
+[2026-12-17 07:50:19,317] [DEBUG] [celery.utils.functional] 
+def error_callback(request, exc, tb, rule_id, message_uid, message_subject, message_date, uid_validity=0):
+    return 1
+
+[2026-12-17 07:50:19,318] [DEBUG] [celery.utils.functional] 
+def llmindex_index(*, iter_wrapper="0", rebuild="1"):
+    return 1
+
+[2026-12-17 07:50:19,318] [DEBUG] [celery.utils.functional] 
+def xstarmap(task, it):
+    return 1
+
+[2026-12-17 07:50:19,319] [DEBUG] [celery.utils.functional] 
+def send_webhook(url, data, headers, files, *, as_json="0"):
+    return 1
+
+[2026-12-17 07:50:19,320] [DEBUG] [celery.utils.functional] 
+def update_document_content_maybe_archive_file(document_id, *, remote_ocr="0"):
+    return 1
+
+[2026-12-17 07:50:19,320] [DEBUG] [celery.utils.functional] 
+def remove_document_from_index(self, doc_id):
+    return 1
+
+[2026-12-17 07:50:19,320] [DEBUG] [celery.utils.functional] 
+def remove_document_from_llm_index(document):
+    return 1
+
+[2026-12-17 07:50:19,321] [DEBUG] [celery.utils.functional] 
+def clear_expired_sessions():
+    return 1
+
+[2026-12-17 07:50:19,321] [DEBUG] [celery.utils.functional] 
+def restore_archive_serial_numbers_task(self, backup, *args, **kwargs):
+    return 1
+
+[2026-12-17 07:50:19,322] [DEBUG] [celery.utils.functional] 
+def chunks(task, it, n):
+    return 1
+
+[2026-12-17 07:50:19,323] [DEBUG] [celery.utils.functional] 
+def process_mail_accounts(self, account_ids=0):
+    return 1
+
+[2026-12-17 07:50:19,323] [DEBUG] [celery.utils.functional] 
+def check_scheduled_workflows():
+    return 1
+
+[2026-12-17 07:50:19,324] [DEBUG] [celery.utils.functional] 
+def sanity_check(*, raise_on_error="0"):
+    return 1
+
+[2026-12-17 07:50:19,324] [DEBUG] [celery.utils.functional] 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+[2026-12-17 07:50:19,325] [DEBUG] [celery.utils.functional] 
+def apply_ai_suggestions(self, action_id, document_id):
+    return 1
+
+[2026-12-17 07:50:19,325] [DEBUG] [celery.utils.functional] 
+def chain(*args, **kwargs):
+    return 1
+
+[2026-12-17 07:50:19,325] [DEBUG] [celery.utils.functional] 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+[2026-12-17 07:50:19,326] [DEBUG] [celery.utils.functional] 
+def build_share_link_bundle(bundle_id):
+    return 1
+
+[2026-12-17 07:50:19,326] [DEBUG] [celery.utils.functional] 
+def index_optimize():
+    return 1
+
+[2026-12-17 07:50:19,467] [INFO] [celery.worker.strategy] Task documents.tasks.consume_file[c2502ec4-890b-4816-bb5e-c21f3dd1c1b6] received
+[2026-12-17 07:50:19,470] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.consume_file', 'c2502ec4-890b-4816-bb5e-c21f3dd1c1b6', {'lang': 'py', 'task': 'documents.tasks.consume_file', 'id': 'c2502ec4-890b-4816-bb5e-c21f3dd1c1b6', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': 'c2502ec4-890b-4816-bb5e-c21f3dd1c1b6', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': "{'input_doc': ConsumableDocument(source=<DocumentSource.WebUI: 4>, original_file=PosixPath('/tmp/paperless/tmpi15t1mt1/notice-greywater.jpg'), root_document_id=None, original_path=None, mailrule_id=None, mime_type='image/jpeg'), 'overrides': DocumentMetadataOverrides(filename='notice-greywater.jpg', title=None, correspondent_id=None, document_type_id=None, tag_ids=None, storage_path_id=None, created=None, asn=None, owner_id=2, view_users=None, view_groups=None, change_users=None, change_groups=None, custom_fields=None, skip_asn_if_exists=False, version_label=None, actor_id=None, remote_ocr=False, barcodes=None)}",... kwargs:{})
+[2026-12-17 07:50:19,487] [INFO] [celery.worker.strategy] Task documents.tasks.consume_file[2d2130f7-5b26-4e98-a11d-ab659729c8a3] received
+[2026-12-17 07:50:19,494] [INFO] [celery.worker.strategy] Task documents.tasks.consume_file[834c1f76-184e-424e-a7ab-e06af31357c4] received
+[2026-12-17 07:50:19,509] [INFO] [celery.worker.strategy] Task documents.tasks.consume_file[3360e164-8113-4b9f-afa9-f3e4ad7ec2a9] received
+[2026-12-17 07:50:19,519] [INFO] [celery.worker.strategy] Task documents.tasks.consume_file[f968bb05-9276-460b-8bb7-7c2f01995487] received
+[2026-12-17 07:50:27,512] [INFO] [celery.app.trace] Task documents.tasks.consume_file[c2502ec4-890b-4816-bb5e-c21f3dd1c1b6] succeeded in 8.035163670079783s: {'document_id': 1}
+[2026-12-17 07:50:27,599] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.consume_file', '2d2130f7-5b26-4e98-a11d-ab659729c8a3', {'lang': 'py', 'task': 'documents.tasks.consume_file', 'id': '2d2130f7-5b26-4e98-a11d-ab659729c8a3', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': '2d2130f7-5b26-4e98-a11d-ab659729c8a3', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': "{'input_doc': ConsumableDocument(source=<DocumentSource.WebUI: 4>, original_file=PosixPath('/tmp/paperless/tmpr6srbai8/receipt-saltmarsh.png'), root_document_id=None, original_path=None, mailrule_id=None, mime_type='image/png'), 'overrides': DocumentMetadataOverrides(filename='receipt-saltmarsh.png', title=None, correspondent_id=None, document_type_id=None, tag_ids=None, storage_path_id=None, created=None, asn=None, owner_id=2, view_users=None, view_groups=None, change_users=None, change_groups=None, custom_fields=None, skip_asn_if_exists=False, version_label=None, actor_id=None, remote_ocr=False, barcodes=None)}",... kwargs:{})
+[2026-12-17 07:50:28,816] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.consume_file', '834c1f76-184e-424e-a7ab-e06af31357c4', {'lang': 'py', 'task': 'documents.tasks.consume_file', 'id': '834c1f76-184e-424e-a7ab-e06af31357c4', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': '834c1f76-184e-424e-a7ab-e06af31357c4', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': "{'input_doc': ConsumableDocument(source=<DocumentSource.WebUI: 4>, original_file=PosixPath('/tmp/paperless/tmpfsahn3ki/minutes-dunmoor.pdf'), root_document_id=None, original_path=None, mailrule_id=None, mime_type='application/pdf'), 'overrides': DocumentMetadataOverrides(filename='minutes-dunmoor.pdf', title=None, correspondent_id=None, document_type_id=None, tag_ids=None, storage_path_id=None, created=None, asn=None, owner_id=2, view_users=None, view_groups=None, change_users=None, change_groups=None, custom_fields=None, skip_asn_if_exists=False, version_label=None, actor_id=None, remote_ocr=False,... kwargs:{})
+[2026-12-17 07:50:34,396] [INFO] [celery.app.trace] Task documents.tasks.consume_file[2d2130f7-5b26-4e98-a11d-ab659729c8a3] succeeded in 5.362555794999935s: {'document_id': 2}
+[2026-12-17 07:50:34,468] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.consume_file', '3360e164-8113-4b9f-afa9-f3e4ad7ec2a9', {'lang': 'py', 'task': 'documents.tasks.consume_file', 'id': '3360e164-8113-4b9f-afa9-f3e4ad7ec2a9', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': '3360e164-8113-4b9f-afa9-f3e4ad7ec2a9', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': "{'input_doc': ConsumableDocument(source=<DocumentSource.WebUI: 4>, original_file=PosixPath('/tmp/paperless/tmppnhp38el/letter-ferndale.jpg'), root_document_id=None, original_path=None, mailrule_id=None, mime_type='image/jpeg'), 'overrides': DocumentMetadataOverrides(filename='letter-ferndale.jpg', title=None, correspondent_id=None, document_type_id=None, tag_ids=None, storage_path_id=None, created=None, asn=None, owner_id=2, view_users=None, view_groups=None, change_users=None, change_groups=None, custom_fields=None, skip_asn_if_exists=False, version_label=None, actor_id=None, remote_ocr=False, barcodes=None)}",... kwargs:{})
+[2026-12-17 07:50:39,028] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.consume_file', 'f968bb05-9276-460b-8bb7-7c2f01995487', {'lang': 'py', 'task': 'documents.tasks.consume_file', 'id': 'f968bb05-9276-460b-8bb7-7c2f01995487', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': 'f968bb05-9276-460b-8bb7-7c2f01995487', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': "{'input_doc': ConsumableDocument(source=<DocumentSource.WebUI: 4>, original_file=PosixPath('/tmp/paperless/tmphuxgu2xq/invoice-quillfeather.png'), root_document_id=None, original_path=None, mailrule_id=None, mime_type='image/png'), 'overrides': DocumentMetadataOverrides(filename='invoice-quillfeather.png', title=None, correspondent_id=None, document_type_id=None, tag_ids=None, storage_path_id=None, created=None, asn=None, owner_id=2, view_users=None, view_groups=None, change_users=None, change_groups=None, custom_fields=None, skip_asn_if_exists=False, version_label=None, actor_id=None, remote_ocr=False,... kwargs:{})
+[2026-12-17 07:50:41,627] [INFO] [celery.app.trace] Task documents.tasks.consume_file[834c1f76-184e-424e-a7ab-e06af31357c4] succeeded in 2.3874120840337127s: {'document_id': 3}
+[2026-12-17 07:50:51,684] [INFO] [celery.app.trace] Task documents.tasks.consume_file[3360e164-8113-4b9f-afa9-f3e4ad7ec2a9] succeeded in 7.071468378067948s: {'document_id': 4}
+[2026-12-17 07:51:00,428] [INFO] [celery.app.trace] Task documents.tasks.consume_file[f968bb05-9276-460b-8bb7-7c2f01995487] succeeded in 5.379069876973517s: {'document_id': 5}
+[2026-12-17 07:52:59,994] [DEBUG] [celery.beat] beat: Synchronizing schedule...
+[2026-12-17 07:53:00,045] [INFO] [celery.beat] Scheduler: Sending due task Check all e-mail accounts (paperless_mail.tasks.process_mail_accounts)
+[2026-12-17 07:53:00,193] [DEBUG] [celery.beat] paperless_mail.tasks.process_mail_accounts sent. id->210055c1-38f5-4225-bfb7-105162c04458
+[2026-12-17 07:53:00,197] [DEBUG] [celery.beat] beat: Waking up in 5.00 minutes.
+[2026-12-17 07:53:00,199] [INFO] [celery.worker.strategy] Task paperless_mail.tasks.process_mail_accounts[210055c1-38f5-4225-bfb7-105162c04458] received
+[2026-12-17 07:53:00,203] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('paperless_mail.tasks.process_mail_accounts', '210055c1-38f5-4225-bfb7-105162c04458', {'lang': 'py', 'task': 'paperless_mail.tasks.process_mail_accounts', 'id': '210055c1-38f5-4225-bfb7-105162c04458', 'shadow': None, 'eta': None, 'expires': '2026-12-17T08:02:00.077797+00:00', 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': '210055c1-38f5-4225-bfb7-105162c04458', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen174@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'scheduled', 'celery_beat_task': True, 'properties': {'correlation_id': '210055c1-38f5-4225-bfb7-105162c04458', 'reply_to': '17b7908d-0379-32f5-ab51-fddf769bd06f', 'delivery_mode': 2, 'expiration': '540000', 'delivery_info': {'exchange': '', 'routing_key': 'celery'}, 'priority': 0, 'body_encoding': 'base64', 'delivery_tag': '52906a01-8314-4810-a0e9-afe3eb8d4525'}, 'reply_to': '17b7908d-0379-32f5-ab51-fddf769bd06f',... kwargs:{})
+[2026-12-17 07:53:00,320] [INFO] [celery.app.trace] Task paperless_mail.tasks.process_mail_accounts[210055c1-38f5-4225-bfb7-105162c04458] succeeded in 0.10950591694563627s: 'No new documents were added.'
+[2026-12-17 07:58:00,199] [DEBUG] [celery.beat] beat: Synchronizing schedule...
+[2026-12-17 07:58:00,214] [DEBUG] [celery.beat] beat: Waking up in 5.00 minutes.
+[2026-12-17 07:59:38,223] [INFO] [celery.worker.strategy] Task documents.bulk_operations.execute_bulk_operation[fd0e88a9-7c46-496e-970a-1691ea3df353] received
+[2026-12-17 07:59:38,228] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.bulk_operations.execute_bulk_operation', 'fd0e88a9-7c46-496e-970a-1691ea3df353', {'lang': 'py', 'task': 'documents.bulk_operations.execute_bulk_operation', 'id': 'fd0e88a9-7c46-496e-970a-1691ea3df353', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': 'fd0e88a9-7c46-496e-970a-1691ea3df353', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': "{'operation': 'edit_pdf', 'document_ids': [3], 'parameters': {'operations': [{...}], 'delete_original': False, 'update_document': True, 'include_metadata': True, 'source_mode': 'explicit_selection'}, 'user_id': 2, 'trigger_source': 'web_ui'}", 'origin': 'gen203@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'web_ui', 'properties': {'correlation_id': 'fd0e88a9-7c46-496e-970a-1691ea3df353', 'reply_to': '6d657981-135e-3d6c-be56-b5e4fc1301f9', 'delivery_mode': 2, 'delivery_info': {'exchange': '',... kwargs:{})
+[2026-12-17 07:59:38,573] [INFO] [celery.worker.strategy] Task documents.tasks.consume_file[668d0fdf-3bc1-4504-8d59-ab1ad512f946] received
+[2026-12-17 07:59:38,575] [INFO] [celery.app.trace] Task documents.bulk_operations.execute_bulk_operation[fd0e88a9-7c46-496e-970a-1691ea3df353] succeeded in 0.337855749996379s: {'operation': 'edit_pdf', 'document_count': 1}
+[2026-12-17 07:59:38,628] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.consume_file', '668d0fdf-3bc1-4504-8d59-ab1ad512f946', {'lang': 'py', 'task': 'documents.tasks.consume_file', 'id': '668d0fdf-3bc1-4504-8d59-ab1ad512f946', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': 'fd0e88a9-7c46-496e-970a-1691ea3df353', 'parent_id': 'fd0e88a9-7c46-496e-970a-1691ea3df353', 'argsrepr': '()', 'kwargsrepr': "{'input_doc': ConsumableDocument(source=<DocumentSource.ConsumeFolder: 1>, original_file=PosixPath('/tmp/paperless/tmppmhkpy2h/3_edited.pdf'), root_document_id=3, original_path=None, mailrule_id=None, mime_type='application/pdf'), 'overrides': DocumentMetadataOverrides(filename=None, title='minutes-dunmoor', correspondent_id=None, document_type_id=None, tag_ids=[], storage_path_id=None, created=datetime.date(2026, 12, 17), asn=None, owner_id=2, view_users=[], view_groups=[], change_users=[], change_groups=[], custom_fields={}, skip_asn_if_exists=False, version_label=None,... kwargs:{})
+[2026-12-17 07:59:42,808] [INFO] [celery.app.trace] Task documents.tasks.consume_file[668d0fdf-3bc1-4504-8d59-ab1ad512f946] succeeded in 1.6856991259846836s: {'document_id': 6}
+[2026-12-17 08:00:06,189] [INFO] [celery.worker.strategy] Task documents.bulk_operations.execute_bulk_operation[c1cec2b3-5ebd-437c-9650-e93081d43ed8] received
+[2026-12-17 08:00:06,193] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.bulk_operations.execute_bulk_operation', 'c1cec2b3-5ebd-437c-9650-e93081d43ed8', {'lang': 'py', 'task': 'documents.bulk_operations.execute_bulk_operation', 'id': 'c1cec2b3-5ebd-437c-9650-e93081d43ed8', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': 'c1cec2b3-5ebd-437c-9650-e93081d43ed8', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': "{'operation': 'edit_pdf', 'document_ids': [6], 'parameters': {'operations': [{...}], 'delete_original': False, 'update_document': True, 'include_metadata': True, 'source_mode': 'explicit_selection'}, 'user_id': 2, 'trigger_source': 'web_ui'}", 'origin': 'gen203@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'web_ui', 'properties': {'correlation_id': 'c1cec2b3-5ebd-437c-9650-e93081d43ed8', 'reply_to': '6d657981-135e-3d6c-be56-b5e4fc1301f9', 'delivery_mode': 2, 'delivery_info': {'exchange': '',... kwargs:{})
+[2026-12-17 08:00:06,548] [INFO] [celery.worker.strategy] Task documents.tasks.consume_file[48ffb7c2-5922-4e39-9ac2-33b782df4534] received
+[2026-12-17 08:00:06,549] [INFO] [celery.app.trace] Task documents.bulk_operations.execute_bulk_operation[c1cec2b3-5ebd-437c-9650-e93081d43ed8] succeeded in 0.34482562507037073s: {'operation': 'edit_pdf', 'document_count': 1}
+[2026-12-17 08:00:06,603] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.consume_file', '48ffb7c2-5922-4e39-9ac2-33b782df4534', {'lang': 'py', 'task': 'documents.tasks.consume_file', 'id': '48ffb7c2-5922-4e39-9ac2-33b782df4534', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': 'c1cec2b3-5ebd-437c-9650-e93081d43ed8', 'parent_id': 'c1cec2b3-5ebd-437c-9650-e93081d43ed8', 'argsrepr': '()', 'kwargsrepr': "{'input_doc': ConsumableDocument(source=<DocumentSource.ConsumeFolder: 1>, original_file=PosixPath('/tmp/paperless/tmpxy9y2jkw/3_edited.pdf'), root_document_id=3, original_path=None, mailrule_id=None, mime_type='application/pdf'), 'overrides': DocumentMetadataOverrides(filename=None, title='minutes-dunmoor', correspondent_id=None, document_type_id=None, tag_ids=[], storage_path_id=None, created=datetime.date(2026, 12, 17), asn=None, owner_id=2, view_users=[], view_groups=[], change_users=[], change_groups=[], custom_fields={}, skip_asn_if_exists=False, version_label=None,... kwargs:{})
+[2026-12-17 08:00:08,739] [INFO] [celery.app.trace] Task documents.tasks.consume_file[48ffb7c2-5922-4e39-9ac2-33b782df4534] succeeded in 1.601947793038562s: {'document_id': 7}
+[2026-12-17 08:01:01,259] [INFO] [celery.worker.strategy] Task documents.bulk_operations.execute_bulk_operation[4ee95fb2-a9b9-4ad1-9313-17d299e56d7a] received
+[2026-12-17 08:01:01,263] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.bulk_operations.execute_bulk_operation', '4ee95fb2-a9b9-4ad1-9313-17d299e56d7a', {'lang': 'py', 'task': 'documents.bulk_operations.execute_bulk_operation', 'id': '4ee95fb2-a9b9-4ad1-9313-17d299e56d7a', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': '4ee95fb2-a9b9-4ad1-9313-17d299e56d7a', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': "{'operation': 'reprocess', 'document_ids': [3], 'parameters': {'remote_ocr': False}, 'user_id': 2, 'trigger_source': 'web_ui'}", 'origin': 'gen203@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'web_ui', 'properties': {'correlation_id': '4ee95fb2-a9b9-4ad1-9313-17d299e56d7a', 'reply_to': '6c75da71-76cb-3340-82fa-db719b96c37f', 'delivery_mode': 2, 'delivery_info': {'exchange': '', 'routing_key': 'celery'}, 'priority': 0, 'body_encoding': 'base64', 'delivery_tag':... kwargs:{})
+[2026-12-17 08:01:01,397] [INFO] [celery.worker.strategy] Task documents.tasks.update_document_content_maybe_archive_file[74f7ea79-0013-4455-b554-210c9fce22c4] received
+[2026-12-17 08:01:01,411] [INFO] [celery.app.trace] Task documents.bulk_operations.execute_bulk_operation[4ee95fb2-a9b9-4ad1-9313-17d299e56d7a] succeeded in 0.14079366601072252s: {'operation': 'reprocess', 'document_count': 1}
+[2026-12-17 08:01:01,478] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.update_document_content_maybe_archive_file', '74f7ea79-0013-4455-b554-210c9fce22c4', {'lang': 'py', 'task': 'documents.tasks.update_document_content_maybe_archive_file', 'id': '74f7ea79-0013-4455-b554-210c9fce22c4', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': '4ee95fb2-a9b9-4ad1-9313-17d299e56d7a', 'parent_id': '4ee95fb2-a9b9-4ad1-9313-17d299e56d7a', 'argsrepr': '()', 'kwargsrepr': "{'document_id': 7, 'remote_ocr': False}", 'origin': 'gen1155@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'manual', 'properties': {'correlation_id': '74f7ea79-0013-4455-b554-210c9fce22c4', 'reply_to': '4c4d2153-0397-36b1-a24b-f46ad5516bc7', 'delivery_mode': 2, 'delivery_info': {'exchange': '', 'routing_key': 'celery'}, 'priority': 0, 'body_encoding': 'base64', 'delivery_tag': 'b2368e9d-3685-4407-ad25-8011260b04e8'}, 'reply_to':... kwargs:{})
+[2026-12-17 08:01:03,319] [INFO] [celery.app.trace] Task documents.tasks.update_document_content_maybe_archive_file[74f7ea79-0013-4455-b554-210c9fce22c4] succeeded in 1.3632795419543982s: None
+[2026-12-17 08:01:33,980] [INFO] [celery.worker.strategy] Task documents.bulk_operations.execute_bulk_operation[1c9606ce-1c82-4dbe-b927-910b164cab96] received
+[2026-12-17 08:01:33,985] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.bulk_operations.execute_bulk_operation', '1c9606ce-1c82-4dbe-b927-910b164cab96', {'lang': 'py', 'task': 'documents.bulk_operations.execute_bulk_operation', 'id': '1c9606ce-1c82-4dbe-b927-910b164cab96', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': '1c9606ce-1c82-4dbe-b927-910b164cab96', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': "{'operation': 'edit_pdf', 'document_ids': [7], 'parameters': {'operations': [{...}], 'delete_original': False, 'update_document': True, 'include_metadata': True, 'source_mode': 'explicit_selection'}, 'user_id': 2, 'trigger_source': 'web_ui'}", 'origin': 'gen203@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'web_ui', 'properties': {'correlation_id': '1c9606ce-1c82-4dbe-b927-910b164cab96', 'reply_to': '4b892baf-b525-371a-9edf-7e918b3c61e5', 'delivery_mode': 2, 'delivery_info': {'exchange': '',... kwargs:{})
+[2026-12-17 08:01:34,516] [INFO] [celery.worker.strategy] Task documents.tasks.consume_file[cbf83b26-c7d4-4353-8508-bf71f17961f9] received
+[2026-12-17 08:01:34,517] [INFO] [celery.app.trace] Task documents.bulk_operations.execute_bulk_operation[1c9606ce-1c82-4dbe-b927-910b164cab96] succeeded in 0.5225695839617401s: {'operation': 'edit_pdf', 'document_count': 1}
+[2026-12-17 08:01:34,587] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.consume_file', 'cbf83b26-c7d4-4353-8508-bf71f17961f9', {'lang': 'py', 'task': 'documents.tasks.consume_file', 'id': 'cbf83b26-c7d4-4353-8508-bf71f17961f9', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': '1c9606ce-1c82-4dbe-b927-910b164cab96', 'parent_id': '1c9606ce-1c82-4dbe-b927-910b164cab96', 'argsrepr': '()', 'kwargsrepr': "{'input_doc': ConsumableDocument(source=<DocumentSource.ConsumeFolder: 1>, original_file=PosixPath('/tmp/paperless/tmp728h_esx/3_edited.pdf'), root_document_id=3, original_path=None, mailrule_id=None, mime_type='application/pdf'), 'overrides': DocumentMetadataOverrides(filename=None, title='minutes-dunmoor', correspondent_id=None, document_type_id=None, tag_ids=[], storage_path_id=None, created=datetime.date(2026, 12, 17), asn=None, owner_id=2, view_users=[], view_groups=[], change_users=[], change_groups=[], custom_fields={}, skip_asn_if_exists=False, version_label=None,... kwargs:{})
+[2026-12-17 08:01:37,483] [INFO] [celery.app.trace] Task documents.tasks.consume_file[cbf83b26-c7d4-4353-8508-bf71f17961f9] succeeded in 2.180610084091313s: {'document_id': 8}
+[2026-12-17 08:02:58,977] [INFO] [celery.worker.strategy] Task documents.bulk_operations.execute_bulk_operation[0c63356e-0ac8-42be-a44e-b96b54e4fe5d] received
+[2026-12-17 08:02:58,982] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.bulk_operations.execute_bulk_operation', '0c63356e-0ac8-42be-a44e-b96b54e4fe5d', {'lang': 'py', 'task': 'documents.bulk_operations.execute_bulk_operation', 'id': '0c63356e-0ac8-42be-a44e-b96b54e4fe5d', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': '0c63356e-0ac8-42be-a44e-b96b54e4fe5d', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': "{'operation': 'reprocess', 'document_ids': [3], 'parameters': {'remote_ocr': False}, 'user_id': 2, 'trigger_source': 'web_ui'}", 'origin': 'gen203@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'web_ui', 'properties': {'correlation_id': '0c63356e-0ac8-42be-a44e-b96b54e4fe5d', 'reply_to': '4b892baf-b525-371a-9edf-7e918b3c61e5', 'delivery_mode': 2, 'delivery_info': {'exchange': '', 'routing_key': 'celery'}, 'priority': 0, 'body_encoding': 'base64', 'delivery_tag':... kwargs:{})
+[2026-12-17 08:02:59,235] [INFO] [celery.worker.strategy] Task documents.tasks.update_document_content_maybe_archive_file[ba7ca4b3-c8f4-4083-a7d8-d7dff6d7d283] received
+[2026-12-17 08:02:59,252] [INFO] [celery.app.trace] Task documents.bulk_operations.execute_bulk_operation[0c63356e-0ac8-42be-a44e-b96b54e4fe5d] succeeded in 0.2630287919891998s: {'operation': 'reprocess', 'document_count': 1}
+[2026-12-17 08:02:59,349] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.update_document_content_maybe_archive_file', 'ba7ca4b3-c8f4-4083-a7d8-d7dff6d7d283', {'lang': 'py', 'task': 'documents.tasks.update_document_content_maybe_archive_file', 'id': 'ba7ca4b3-c8f4-4083-a7d8-d7dff6d7d283', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': '0c63356e-0ac8-42be-a44e-b96b54e4fe5d', 'parent_id': '0c63356e-0ac8-42be-a44e-b96b54e4fe5d', 'argsrepr': '()', 'kwargsrepr': "{'document_id': 8, 'remote_ocr': False}", 'origin': 'gen1358@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'manual', 'properties': {'correlation_id': 'ba7ca4b3-c8f4-4083-a7d8-d7dff6d7d283', 'reply_to': '041fc44a-8eaf-3f54-92af-14e6626699c5', 'delivery_mode': 2, 'delivery_info': {'exchange': '', 'routing_key': 'celery'}, 'priority': 0, 'body_encoding': 'base64', 'delivery_tag': 'b4eb6cec-c183-4773-9f32-0ad5f8d362e5'}, 'reply_to':... kwargs:{})
+[2026-12-17 08:03:00,192] [DEBUG] [celery.beat] beat: Synchronizing schedule...
+[2026-12-17 08:03:00,225] [INFO] [celery.beat] Scheduler: Sending due task Check all e-mail accounts (paperless_mail.tasks.process_mail_accounts)
+[2026-12-17 08:03:00,290] [DEBUG] [celery.beat] paperless_mail.tasks.process_mail_accounts sent. id->b2e29ddd-5b34-4029-8294-56ebc0d0015a
+[2026-12-17 08:03:00,290] [INFO] [celery.worker.strategy] Task paperless_mail.tasks.process_mail_accounts[b2e29ddd-5b34-4029-8294-56ebc0d0015a] received
+[2026-12-17 08:03:00,291] [DEBUG] [celery.beat] beat: Waking up in 2.00 minutes.
+[2026-12-17 08:03:00,292] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('paperless_mail.tasks.process_mail_accounts', 'b2e29ddd-5b34-4029-8294-56ebc0d0015a', {'lang': 'py', 'task': 'paperless_mail.tasks.process_mail_accounts', 'id': 'b2e29ddd-5b34-4029-8294-56ebc0d0015a', 'shadow': None, 'eta': None, 'expires': '2026-12-17T08:12:00.234954+00:00', 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': 'b2e29ddd-5b34-4029-8294-56ebc0d0015a', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen174@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'scheduled', 'celery_beat_task': True, 'properties': {'correlation_id': 'b2e29ddd-5b34-4029-8294-56ebc0d0015a', 'reply_to': '17b7908d-0379-32f5-ab51-fddf769bd06f', 'delivery_mode': 2, 'expiration': '540000', 'delivery_info': {'exchange': '', 'routing_key': 'celery'}, 'priority': 0, 'body_encoding': 'base64', 'delivery_tag': 'b71d8262-e16c-4601-b201-6e101780cc32'}, 'reply_to': '17b7908d-0379-32f5-ab51-fddf769bd06f',... kwargs:{})
+[2026-12-17 08:03:01,292] [INFO] [celery.app.trace] Task documents.tasks.update_document_content_maybe_archive_file[ba7ca4b3-c8f4-4083-a7d8-d7dff6d7d283] succeeded in 1.4261950840009376s: None
+[2026-12-17 08:03:06,636] [INFO] [celery.app.trace] Task paperless_mail.tasks.process_mail_accounts[b2e29ddd-5b34-4029-8294-56ebc0d0015a] succeeded in 0.03059879201464355s: 'No new documents were added.'
+[2026-12-17 08:03:46,509] [INFO] [celery.worker.strategy] Task documents.bulk_operations.execute_bulk_operation[99283523-5be5-476b-9d10-cbd23c6287ac] received
+[2026-12-17 08:03:46,515] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.bulk_operations.execute_bulk_operation', '99283523-5be5-476b-9d10-cbd23c6287ac', {'lang': 'py', 'task': 'documents.bulk_operations.execute_bulk_operation', 'id': '99283523-5be5-476b-9d10-cbd23c6287ac', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': '99283523-5be5-476b-9d10-cbd23c6287ac', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': "{'operation': 'edit_pdf', 'document_ids': [8], 'parameters': {'operations': [{...}], 'delete_original': False, 'update_document': False, 'include_metadata': True, 'source_mode': 'explicit_selection'}, 'user_id': 2, 'trigger_source': 'web_ui'}", 'origin': 'gen203@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'web_ui', 'properties': {'correlation_id': '99283523-5be5-476b-9d10-cbd23c6287ac', 'reply_to': '6d657981-135e-3d6c-be56-b5e4fc1301f9', 'delivery_mode': 2, 'delivery_info': {'exchange': '',... kwargs:{})
+[2026-12-17 08:03:46,911] [INFO] [celery.worker.strategy] Task documents.tasks.consume_file[1c9c486b-4c6e-4515-91fa-47a6bc48bcdc] received
+[2026-12-17 08:03:46,914] [INFO] [celery.app.trace] Task documents.bulk_operations.execute_bulk_operation[99283523-5be5-476b-9d10-cbd23c6287ac] succeeded in 0.3905873749172315s: {'operation': 'edit_pdf', 'document_count': 1}
+[2026-12-17 08:03:46,989] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.consume_file', '1c9c486b-4c6e-4515-91fa-47a6bc48bcdc', {'lang': 'py', 'task': 'documents.tasks.consume_file', 'id': '1c9c486b-4c6e-4515-91fa-47a6bc48bcdc', 'shadow': None, 'eta': None, 'expires': None, 'group': 'a75610f1-5a10-4d41-be91-78d5c31522ee', 'group_index': 0, 'retries': 0, 'timelimit': [1800, None], 'root_id': '99283523-5be5-476b-9d10-cbd23c6287ac', 'parent_id': '99283523-5be5-476b-9d10-cbd23c6287ac', 'argsrepr': '()', 'kwargsrepr': "{'input_doc': ConsumableDocument(source=<DocumentSource.ConsumeFolder: 1>, original_file=PosixPath('/tmp/paperless/tmp577ozlyp/3_edit_1.pdf'), root_document_id=None, original_path=None, mailrule_id=None, mime_type='application/pdf'), 'overrides': DocumentMetadataOverrides(filename=None, title='minutes-dunmoor', correspondent_id=None, document_type_id=None, tag_ids=[], storage_path_id=None, created=datetime.date(2026, 12, 17), asn=None, owner_id=2, view_users=[2], view_groups=[], change_users=[2], change_groups=[], custom_fields={},... kwargs:{})
+[2026-12-17 08:03:49,377] [INFO] [celery.app.trace] Task documents.tasks.consume_file[1c9c486b-4c6e-4515-91fa-47a6bc48bcdc] succeeded in 1.6862517510307953s: {'document_id': 9}
+[2026-12-17 08:05:00,008] [INFO] [celery.beat] Scheduler: Sending due task Check and run scheduled workflows (documents.tasks.check_scheduled_workflows)
+[2026-12-17 08:05:00,101] [DEBUG] [celery.beat] documents.tasks.check_scheduled_workflows sent. id->eebb1f9e-6faa-49ed-91b8-87a33440e0cc
+[2026-12-17 08:05:00,105] [INFO] [celery.beat] Scheduler: Sending due task Train the classifier (documents.tasks.train_classifier)
+[2026-12-17 08:05:00,105] [INFO] [celery.worker.strategy] Task documents.tasks.check_scheduled_workflows[eebb1f9e-6faa-49ed-91b8-87a33440e0cc] received
+[2026-12-17 08:05:00,110] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.check_scheduled_workflows', 'eebb1f9e-6faa-49ed-91b8-87a33440e0cc', {'lang': 'py', 'task': 'documents.tasks.check_scheduled_workflows', 'id': 'eebb1f9e-6faa-49ed-91b8-87a33440e0cc', 'shadow': None, 'eta': None, 'expires': '2026-12-17T09:04:00.021605+00:00', 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': 'eebb1f9e-6faa-49ed-91b8-87a33440e0cc', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen174@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'scheduled', 'celery_beat_task': True, 'properties': {'correlation_id': 'eebb1f9e-6faa-49ed-91b8-87a33440e0cc', 'reply_to': '17b7908d-0379-32f5-ab51-fddf769bd06f', 'delivery_mode': 2, 'expiration': '3540000', 'delivery_info': {'exchange': '', 'routing_key': 'celery'}, 'priority': 0, 'body_encoding': 'base64', 'delivery_tag': 'b6246b9e-2d41-465f-97c1-dadfa6ab07b8'}, 'reply_to': '17b7908d-0379-32f5-ab51-fddf769bd06f',... kwargs:{})
+[2026-12-17 08:05:00,130] [DEBUG] [celery.beat] documents.tasks.train_classifier sent. id->b85586f0-b02a-4ace-91ac-c4a6b91224c9
+[2026-12-17 08:05:00,131] [INFO] [celery.worker.strategy] Task documents.tasks.train_classifier[b85586f0-b02a-4ace-91ac-c4a6b91224c9] received
+[2026-12-17 08:05:00,133] [DEBUG] [celery.beat] beat: Waking up in 5.00 minutes.
+[2026-12-17 08:05:00,226] [INFO] [celery.app.trace] Task documents.tasks.check_scheduled_workflows[eebb1f9e-6faa-49ed-91b8-87a33440e0cc] succeeded in 0.10836275003384799s: None
+[2026-12-17 08:05:00,250] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.train_classifier', 'b85586f0-b02a-4ace-91ac-c4a6b91224c9', {'lang': 'py', 'task': 'documents.tasks.train_classifier', 'id': 'b85586f0-b02a-4ace-91ac-c4a6b91224c9', 'shadow': None, 'eta': None, 'expires': '2026-12-17T09:04:00.106123+00:00', 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': 'b85586f0-b02a-4ace-91ac-c4a6b91224c9', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen174@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'scheduled', 'celery_beat_task': True, 'properties': {'correlation_id': 'b85586f0-b02a-4ace-91ac-c4a6b91224c9', 'reply_to': '17b7908d-0379-32f5-ab51-fddf769bd06f', 'delivery_mode': 2, 'expiration': '3540000', 'delivery_info': {'exchange': '', 'routing_key': 'celery'}, 'priority': 0, 'body_encoding': 'base64', 'delivery_tag': '9200e5f7-ea84-4182-814d-4fde6da23b4e'}, 'reply_to': '17b7908d-0379-32f5-ab51-fddf769bd06f', 'correlation_id':... kwargs:{})
+[2026-12-17 08:05:02,113] [INFO] [celery.app.trace] Task documents.tasks.train_classifier[b85586f0-b02a-4ace-91ac-c4a6b91224c9] succeeded in 0.035974416066892445s: 'No automatic matching items, not training'
+[2026-12-17 08:07:01,506] [INFO] [celery.worker.strategy] Task documents.bulk_operations.execute_bulk_operation[a69d5981-8c81-4766-9b51-7ffe4bc579cf] received
+[2026-12-17 08:07:01,511] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.bulk_operations.execute_bulk_operation', 'a69d5981-8c81-4766-9b51-7ffe4bc579cf', {'lang': 'py', 'task': 'documents.bulk_operations.execute_bulk_operation', 'id': 'a69d5981-8c81-4766-9b51-7ffe4bc579cf', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': 'a69d5981-8c81-4766-9b51-7ffe4bc579cf', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': "{'operation': 'edit_pdf', 'document_ids': [8], 'parameters': {'operations': [{...}], 'delete_original': False, 'update_document': True, 'include_metadata': True, 'source_mode': 'explicit_selection'}, 'user_id': 2, 'trigger_source': 'web_ui'}", 'origin': 'gen203@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'web_ui', 'properties': {'correlation_id': 'a69d5981-8c81-4766-9b51-7ffe4bc579cf', 'reply_to': 'f0ae6aa7-2acc-31ca-8820-03b8b0957654', 'delivery_mode': 2, 'delivery_info': {'exchange': '',... kwargs:{})
+[2026-12-17 08:07:01,881] [INFO] [celery.worker.strategy] Task documents.tasks.consume_file[47e309ee-5d5d-4cd9-a7f5-eb3dc7c28307] received
+[2026-12-17 08:07:01,882] [INFO] [celery.app.trace] Task documents.bulk_operations.execute_bulk_operation[a69d5981-8c81-4766-9b51-7ffe4bc579cf] succeeded in 0.35508879204280674s: {'operation': 'edit_pdf', 'document_count': 1}
+[2026-12-17 08:07:01,953] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.consume_file', '47e309ee-5d5d-4cd9-a7f5-eb3dc7c28307', {'lang': 'py', 'task': 'documents.tasks.consume_file', 'id': '47e309ee-5d5d-4cd9-a7f5-eb3dc7c28307', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': 'a69d5981-8c81-4766-9b51-7ffe4bc579cf', 'parent_id': 'a69d5981-8c81-4766-9b51-7ffe4bc579cf', 'argsrepr': '()', 'kwargsrepr': "{'input_doc': ConsumableDocument(source=<DocumentSource.ConsumeFolder: 1>, original_file=PosixPath('/tmp/paperless/tmpfpf_m5ew/3_edited.pdf'), root_document_id=3, original_path=None, mailrule_id=None, mime_type='application/pdf'), 'overrides': DocumentMetadataOverrides(filename=None, title='minutes-dunmoor', correspondent_id=None, document_type_id=None, tag_ids=[], storage_path_id=None, created=datetime.date(2026, 12, 17), asn=None, owner_id=2, view_users=[2], view_groups=[], change_users=[2], change_groups=[], custom_fields={}, skip_asn_if_exists=False, version_label=None,... kwargs:{})
+[2026-12-17 08:07:09,100] [INFO] [celery.app.trace] Task documents.tasks.consume_file[47e309ee-5d5d-4cd9-a7f5-eb3dc7c28307] succeeded in 1.626986459014006s: {'document_id': 10}
+[2026-12-17 08:08:37,117] [INFO] [celery.worker.strategy] Task documents.bulk_operations.execute_bulk_operation[ed3efc3b-8763-485c-84fd-7c3871c1690a] received
+[2026-12-17 08:08:37,122] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.bulk_operations.execute_bulk_operation', 'ed3efc3b-8763-485c-84fd-7c3871c1690a', {'lang': 'py', 'task': 'documents.bulk_operations.execute_bulk_operation', 'id': 'ed3efc3b-8763-485c-84fd-7c3871c1690a', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': 'ed3efc3b-8763-485c-84fd-7c3871c1690a', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': "{'operation': 'reprocess', 'document_ids': [3], 'parameters': {'remote_ocr': False}, 'user_id': 2, 'trigger_source': 'web_ui'}", 'origin': 'gen203@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'web_ui', 'properties': {'correlation_id': 'ed3efc3b-8763-485c-84fd-7c3871c1690a', 'reply_to': '511dbe2c-6422-3edf-88a5-03d9e77d3cd1', 'delivery_mode': 2, 'delivery_info': {'exchange': '', 'routing_key': 'celery'}, 'priority': 0, 'body_encoding': 'base64', 'delivery_tag':... kwargs:{})
+[2026-12-17 08:08:37,248] [INFO] [celery.worker.strategy] Task documents.tasks.update_document_content_maybe_archive_file[945c2ffe-15ad-4d54-afa2-0458cbb6f818] received
+[2026-12-17 08:08:37,261] [INFO] [celery.app.trace] Task documents.bulk_operations.execute_bulk_operation[ed3efc3b-8763-485c-84fd-7c3871c1690a] succeeded in 0.12993345805443823s: {'operation': 'reprocess', 'document_count': 1}
+[2026-12-17 08:08:37,348] [DEBUG] [celery.pool] TaskPool: Apply <function fast_trace_task at 0xffffb9812610> (args:('documents.tasks.update_document_content_maybe_archive_file', '945c2ffe-15ad-4d54-afa2-0458cbb6f818', {'lang': 'py', 'task': 'documents.tasks.update_document_content_maybe_archive_file', 'id': '945c2ffe-15ad-4d54-afa2-0458cbb6f818', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [1800, None], 'root_id': 'ed3efc3b-8763-485c-84fd-7c3871c1690a', 'parent_id': 'ed3efc3b-8763-485c-84fd-7c3871c1690a', 'argsrepr': '()', 'kwargsrepr': "{'document_id': 10, 'remote_ocr': False}", 'origin': 'gen1799@c86a4fd4a333', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}, 'trigger_source': 'manual', 'properties': {'correlation_id': '945c2ffe-15ad-4d54-afa2-0458cbb6f818', 'reply_to': 'e1e850fe-a4c6-3531-b879-283fe7dac3e9', 'delivery_mode': 2, 'delivery_info': {'exchange': '', 'routing_key': 'celery'}, 'priority': 0, 'body_encoding': 'base64', 'delivery_tag': '293153b7-4f6a-467b-a5d3-9d56315fe87a'}, 'reply_to':... kwargs:{})
+[2026-12-17 08:08:44,152] [INFO] [celery.app.trace] Task documents.tasks.update_document_content_maybe_archive_file[945c2ffe-15ad-4d54-afa2-0458cbb6f818] succeeded in 1.3830839589936659s: None
+[2026-12-17 08:10:00,137] [DEBUG] [celery.beat] beat: Synchronizing schedule...
+[2026-12-17 08:10:00,154] [DEBUG] [celery.beat] beat: Waking up in 3.00 minutes.
